@@ -27,7 +27,13 @@ React is the framework we use to build the Datamatch website. To store user data
 
 ## Setting up your development environment
 
-Since you did the React tutorial, you should have `node` and `npm` installed. If you don't... go do that React tutorial!!
+Since you did the React tutorial, you should have `node` and `npm` installed. If you don't... go do that React tutorial!! Here are the versions of tools I'm working with:
+
+```
+node: v10.16.3
+npm: 6.9.0
+firebase-tools: 8.1.1
+```
 
 ### ACTION ITEMS
 
