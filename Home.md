@@ -1,7 +1,7 @@
 Welcome to bootcamp for Datamatch's Web team! This is an intensive 6 week bootcamp to expose you to the frameworks and tools used to build Datamatch itself. It will introduce you to many concepts used in industry and ways to think about system and security design. Everyone who finishes this bootcamp will be considered for the Datamatch Web Lead role.
 
 ## What do I get out of this?
-The juicy stuff first. At Harvard, there isn't exactly many opportunities to get your hands on practical programming used in the real world/industry. Hopefully, this bootcamp will give you a sense of what creating a user-focused project is like and all the tools to do so. Moreover, with the completion of this bootcamp, you will have the opportunity to join Datamatch's Web team to work on Datamatch itself and Meet24, a mini Datamatch for incoming first-years.
+The juicy stuff first. At Harvard, there aren't exactly many opportunities to get your hands on practical programming used in the real world/industry. Hopefully, this bootcamp will give you a sense of what creating a user-focused project is like and all the tools to do so. Moreover, with the completion of this bootcamp, you will have the opportunity to join Datamatch's Web team to work on Datamatch itself and Meet24, a mini Datamatch for incoming first-years.
 
 ## Prerequisites
 You **should** know how to code. This is not an introduction to programming bootcamp; this is "take your CS50 knowledge" and exponentially increase it. The simple prereq is CS50 programming level. The main thing here is to have knowledge of programming in Javascript. If you aren't sure if you have the prereqs, feel free to reach out to me and I'd love to discuss more.
@@ -14,3 +14,6 @@ Every week, there will be a handful of action items to finish that week's materi
 
 ## Getting help
 I will be hosting "office hours," where people can drop in and ask questions about action items, mind-aching bugs, conceptual misunderstandings or confusions, any questions in general or to just hang out! You can also reach me via email and on Slack.
+
+## What is Datamatch?
+Read more about it on our website [http://datamatch.me/](http://datamatch.me/)!
