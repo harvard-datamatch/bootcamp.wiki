@@ -1,13 +1,15 @@
 Welcome to bootcamp for Datamatch's Web team! This is an intensive 6 week bootcamp to expose you to the frameworks and tools used to build Datamatch itself. It will introduce you to many concepts used in industry and ways to think about system and security design. Everyone who finishes this bootcamp will be considered for the Datamatch Web Lead role.
 
+Every week, I will post a video going over some concepts and doing the programming live for you to follow. Then, there will be some tasks to finish, usually a new feature to implement and exercise your understanding of the material. You'll then submit what you have to me at the end of each week for me to review (mostly for completion).
+
 ## What do I get out of this?
 The juicy stuff first. At Harvard, there aren't exactly many opportunities to get your hands on practical programming used in the real world/industry. Hopefully, this bootcamp will give you a sense of what creating a user-focused project is like and all the tools to do so. Moreover, with the completion of this bootcamp, you will have the opportunity to join Datamatch's Web team to work on Datamatch itself and Meet24, a mini Datamatch for incoming first-years.
 
 ## Prerequisites
 You **should** know how to code. This is not an introduction to programming bootcamp; this is "take your CS50 knowledge" and exponentially increase it. The simple prereq is CS50 programming level. The main thing here is to have knowledge of programming in Javascript. If you aren't sure if you have the prereqs, feel free to reach out to me and I'd love to discuss more.
 
-## Action items ("Assignments")
-Every week, there will be a handful of action items to finish that week's material. They are **required**. It's the summer, who am I kidding to force you all to do work. If you don't finish the week's material, I'll be posting my "solutions" to that week's material after the deadline. But! If you don't do the week's material, you won't understand it as well; you might have trouble following future weeks material, etc.
+## Tasks ("Assignments")
+Every week, there will be a handful of tasks required to finish that week's material. They are **required**. It's the summer, who am I kidding to force you to do work. If you don't finish the week's material, I'll be posting my "solutions" to that week's material after the deadline. But! If you don't do the week's material, you won't understand it as well; you might have trouble following future weeks material, etc. If you need more time to complete the material, I am more than flexible! Just email me or Slack me.
 
 ## Time commitment
 5-10 hours a week, depending on your prior experiences. It might take you more time in reality to really grasp concepts, but truly the more you put into this, the more you will get out of it. There will be plenty of "extra" opportunities and action items I will post, which are 100% optional.
