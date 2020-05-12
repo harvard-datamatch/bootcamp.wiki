@@ -11,3 +11,14 @@ The BEST way to introduce React is with Facebook's own tutorial: [https://reactj
 Yes, it may seem a lot, but it is **worth it** every bit.
 
 ** **ACTION ITEM** **: Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, **do it**!
+
+## Setting up Firebase
+
+React is the framework we use to build the Datamatch website. To store user data, we use Firebase -- essentially a database (but, Firebase is much more) that our React app will talk to directly. Over the next weeks, we'll see how useful Firebase is and how it supports much of our needs. Let us set it up:
+
+1. Create a Firebase account via https://firebase.google.com/. Link your college email or personal, whatever you prefer.
+
+2. Go to your console: https://console.firebase.google.com/. We're gonna create a new project! Name your project whatever you want, I went with `bootcamp`.
+
+3. We don't need Google Analytics, and violà, you've successfully created your Firebase project.
+
