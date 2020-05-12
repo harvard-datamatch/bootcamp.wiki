@@ -3,7 +3,7 @@ Welcome to bootcamp for Datamatch's Web team! This is an intensive 6 week bootca
 Every week, I will post a video going over some concepts and doing the programming live for you to follow. Then, there will be some tasks to finish, usually a new feature to implement and exercise your understanding of the material. You'll then submit what you have to me at the end of each week for me to review (mostly for completion).
 
 ## What do I get out of this?
-The juicy stuff first. At Harvard, there aren't exactly many opportunities to get your hands on practical programming used in the real world/industry. Hopefully, this bootcamp will give you a sense of what creating a user-focused project is like and all the tools to do so. Moreover, with the completion of this bootcamp, you will have the opportunity to join Datamatch's Web team to work on Datamatch itself and Meet24, a mini Datamatch for incoming first-years.
+The juicy stuff first. At Harvard, there aren't exactly many opportunities to get your hands on practical programming used in the real world/industry. Hopefully, this bootcamp will give you a sense of what creating a user-focused project is like and all the tools to do so. Moreover, with the completion of this bootcamp, you will have the opportunity to join Datamatch's Web team to work on Datamatch itself and Meet 24, a mini Datamatch for incoming first-years.
 
 ## Prerequisites
 You **should** know how to code. This is not an introduction to programming bootcamp; this is "take your CS50 knowledge" and exponentially increase it. The simple prereq is CS50 programming level. The main thing here is to have knowledge of programming in Javascript. If you aren't sure if you have the prereqs, feel free to reach out to me and I'd love to discuss more.
