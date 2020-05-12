@@ -10,4 +10,4 @@ The BEST way to introduce React is with Facebook's own tutorial: [https://reactj
 
 Yes, it may seem a lot, but it is **worth it** every bit.
 
-**ACTION ITEM**: Do the React tutorial. You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, **do it**!
+** **ACTION ITEM** **: Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, **do it**!
