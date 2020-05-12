@@ -38,3 +38,5 @@ firebase-tools: 8.1.1
 ### ACTION ITEMS
 
 https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
+
+Adding `"predeploy": "npm run build"`
