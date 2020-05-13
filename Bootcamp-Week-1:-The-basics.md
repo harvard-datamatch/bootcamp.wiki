@@ -56,9 +56,9 @@ firebase-tools: 8.1.1
 
     a. Select `Hosting` for right now.
 
-    a. Select "Use an existing project" and select your `bootcamp` Firebase project.
+    b. Select "Use an existing project" and select your `bootcamp` Firebase project.
 
-    a. You should then set your public directory to be the `build` directory. And configure as a single-page app.
+    c. You should then set your public directory to be the `build` directory. And configure as a single-page app.
 
 1. Build your app's static files for production: `npm run build`.
 
