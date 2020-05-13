@@ -12,8 +12,6 @@ The BEST way to introduce React is with Facebook's own tutorial: [https://reactj
 
 Yes, it may seem a lot, but it is **worth it** every bit. This will be the majority of the work for this week.
 
-***
-
 ### TASK #1
 
 Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, do it!
@@ -21,8 +19,6 @@ Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should 
 ## Setting up Firebase
 
 React is the framework we use to build the Datamatch website. To store user data, we use Firebase, essentially a database (but, Firebase is much more) that our React app will talk to directly. Over the next weeks, we'll see how useful Firebase is and how it supports much of our needs. Let us set it up:
-
-***
 
 ### TASK #2
 
@@ -43,8 +39,6 @@ firebase-tools: 8.1.1
 ```
 
 (I'm pretty sure the versions don't really matter for right now, but if something breaks, it's most likely a version issue, so stop by my office hours to debug it!)
-
-***
 
 ### TASK #3
 
