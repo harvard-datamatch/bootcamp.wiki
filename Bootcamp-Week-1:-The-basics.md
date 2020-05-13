@@ -1,5 +1,3 @@
-# Bootcamp Week 1: The basics
-
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and has the needed requirements for you to develop and run code successfully. This is why week 1 is always the most boring, yet important!, week of bootcamp, so let's get right into it.
 
 ## Learning React
