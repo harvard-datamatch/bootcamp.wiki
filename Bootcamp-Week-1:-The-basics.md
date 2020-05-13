@@ -13,7 +13,7 @@ Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should 
 
 ## Setting up Firebase
 
-React is the framework we use to build the Datamatch website. To store user data, we use Firebase -- essentially a database (but, Firebase is much more) that our React app will talk to directly. Over the next weeks, we'll see how useful Firebase is and how it supports much of our needs. Let us set it up:
+React is the framework we use to build the Datamatch website. To store user data, we use Firebase, essentially a database (but, Firebase is much more) that our React app will talk to directly. Over the next weeks, we'll see how useful Firebase is and how it supports much of our needs. Let us set it up:
 
 ## TASK #2
 
