@@ -54,6 +54,12 @@ firebase-tools: 8.1.1
 
 1. Initialize Firebase in your React app: `firebase init`.
 
+    a. Select `Hosting` for right now.
+
+    a. Select "Use an existing project" and select your `bootcamp` Firebase project.
+
+    a. You should then set your public directory to be the `build` directory. And configure as a single-page app.
+
 1. Build your app's static files for production: `npm run build`.
 
 1. Deploy your app! `firebase deploy`.
