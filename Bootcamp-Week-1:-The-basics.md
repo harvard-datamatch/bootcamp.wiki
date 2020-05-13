@@ -4,6 +4,10 @@ With every coding project, there requires a bit of setup needed to make sure you
 
 You can find the video link for this week here: **Insert link**
 
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1ikiyvYb07cFTYRjf4T1JYjDea9l9o-6jFJHw97ndN-Y/edit?usp=sharing)
+
+Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
+
 ## Learning React
 
 The first step to this whole bootcamp is **learning React**. Javascript is almost solely the only thing you will be using to write code for this project as the framework to build our whole application is React. Yes, you should know at least a little bit of Javascript prior to this (CS50 level is sufficient)!
@@ -24,9 +28,9 @@ React is the framework we use to build the Datamatch website. To store user data
 
 1. Create a Firebase account via https://firebase.google.com/. Link your college email or personal, whatever you prefer.
 
-2. Go to your console: https://console.firebase.google.com/. We're gonna create a new project! Name your project whatever you want, I went with `bootcamp`.
+1. Go to your console: https://console.firebase.google.com/. We're gonna create a new project! Name your project whatever you want, I went with `bootcamp`.
 
-3. We don't need Google Analytics, and violà, you've successfully created your Firebase project!
+1. We don't need Google Analytics, and violà, you've successfully created your Firebase project!
 
 ## Setting up your development environment
 
@@ -42,10 +46,23 @@ firebase-tools: 8.1.1
 
 ### TASK #3
 
-https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
+1. Create a new React app with create-react-app script: `npx create-react-app bootcamp`. Then change directories into the new app you created: `cd bootcamp`.
 
-Adding `"predeploy": "npm run build"`
+1. Install Firebase tools: `npm install -g firebase-tools`.
+
+1. Login to Firebase through the terminal: `firebase login`.
+
+1. Initialize Firebase in your React app: `firebase init`.
+
+1. Build your app's static files for production: `npm run build`.
+
+1. Deploy your app! `firebase deploy`.
+
+If you don't want to run `npm run build` every time before you deploy, you can add `"predeploy": "npm run build"` under hosting in your `firebase.json` file.
 
 ## Once you're done
 
 Fill out this form when you're done! It'll notify me to review your work and let me know you finished.
+
+## Credits/Resources
+https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
