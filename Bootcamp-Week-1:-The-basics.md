@@ -66,9 +66,15 @@ firebase-tools: 8.1.1
 
 If you don't want to run `npm run build` every time before you deploy, you can add `"predeploy": "npm run build"` under hosting in your `firebase.json` file.
 
+### Additional (totally optional) task
+
+Create a new Firebase project `tic-tac-toe` and host your Tic Tac Toe React app that you created from the tutorial using Firebase hosting.
+
 ## Once you're done
 
-Fill out this form when you're done! It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/m1qe1AT3aHrbe9oc9) when you're done! It'll notify me to review your work and let me know you finished.
+
+Form link: https://forms.gle/m1qe1AT3aHrbe9oc9
 
 ## Credits/Resources
 https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
