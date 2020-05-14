@@ -2,7 +2,7 @@ With every coding project, there requires a bit of setup needed to make sure you
 
 ## Video
 
-You can find the video link for this week here: **Insert link**
+You can find the video link for this week here: [Video](https://harvard.zoom.us/rec/share/484lD7Wg0V5LHaviylmBQJYoXZzPaaa81nccq6FcmUmThjiuLwoElbbm35546jLS?startTime=1589417354000)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1ikiyvYb07cFTYRjf4T1JYjDea9l9o-6jFJHw97ndN-Y/edit?usp=sharing)
 
