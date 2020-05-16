@@ -1,1 +1,16 @@
-stub
+This week, we will be working on expanding our basic React application to allow for multiple pages and implementing basic user authentication (user sign-up, login, confirming email, etc.). As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
+
+## Video
+
+You can find the video link for this week here: **Insert link**
+
+You can find the slides here: **Insert link**
+
+Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
+
+## React Router
+
+The easiest way to add multiple pages to your React application is to use a router; a router takes in requests from the user (the specific path/link the user wants) and dynamically renders the correct page (read React component) for the user.
+
+### TASK #1
+
