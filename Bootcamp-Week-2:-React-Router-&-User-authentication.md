@@ -38,3 +38,20 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 ## Setting up Firebase and React-Redux-Firebase
 
+Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application and to turn on Firebase user authentication.
+
+1. Install Firebase for our React app: `npm install --save firebase`
+
+1. Go to Firebase to register your app. Then copy the config to your `index.js` file.
+
+    ```js
+    import firebase from "firebase/app";
+
+    const firebaseConfig = {
+      apiKey: "some_api_key",
+      authDomain: "blah.firebaseapp.com",
+      ...
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    ```
