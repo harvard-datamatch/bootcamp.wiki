@@ -35,3 +35,6 @@ The easiest way to add multiple pages to your React application is to use a rout
     * If you weren't able to catch some of my code, here are the changes I've made so far: [link](https://github.com/harvard-datamatch/bootcamp/commit/6e375f1db7f49ba516245b80331b9ae133c0bebc). You'll want to look on the right side for my changes.
 
 1. Write some CSS! Spice up your page however you want.
+
+## Setting up Firebase and React-Redux-Firebase
+
