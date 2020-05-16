@@ -21,3 +21,11 @@ The easiest way to add multiple pages to your React application is to use a rout
     ```js
     import { BrowserRouter as Router } from "react-router-dom";
     ```
+
+1. Then wrap your App component with the Router:
+
+    ```js
+    <Router>
+      <App />
+    </Router>
+    ```
