@@ -29,3 +29,5 @@ The easiest way to add multiple pages to your React application is to use a rout
       <App />
     </Router>
     ```
+
+1. Follow the video to create routes to the Main page, Register page, and App page (and the actual pages themselves).
