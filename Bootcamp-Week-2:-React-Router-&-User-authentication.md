@@ -80,6 +80,8 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 Now, that we have all of Firebase + React set-up, phew! We can actually implement registering/signing-up a new user.
 
+### Task #3
+
 ## Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
