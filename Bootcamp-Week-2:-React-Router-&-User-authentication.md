@@ -70,11 +70,15 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 1. Install the following packages: `npm install --save redux react-redux react-redux-firebase`
 
-1. Follow the video to initialize React-Redux-Firebase and connect to React app. We use [this](https://react-redux-firebase.com/#use) as a guide to this part.
+1. Install the Redux DevTools Extension (optional, but super helpful!!!). I use it a lot to explain things, but it's just a really nice way to visualize everything. http://extension.remotedev.io/#installation
 
-* If you weren't able to catch some of my code, you can find my changes for this part here: **Insert link**
+1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use [this](https://react-redux-firebase.com/#use) as a guide to this part.
+
+    * If you weren't able to catch some of my code, you can find my changes for this part here: **Insert link**
 
 ## User Authentication
+
+Now, that we have all of Firebase + React set-up, phew! We can actually implement registering/signing-up a new user.
 
 ## Resources
 
