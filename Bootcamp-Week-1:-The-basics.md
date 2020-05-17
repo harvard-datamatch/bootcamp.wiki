@@ -20,7 +20,7 @@ Yes, it may seem a lot, but it is **worth it** every bit. This will be the major
 
 Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, do it!
 
-## Setting up Firebase
+## Setting up Firebase Project
 
 React is the framework we use to build the Datamatch website. To store user data, we use Firebase, essentially a database (but, Firebase is much more) that our React app will talk to directly. Over the next weeks, we'll see how useful Firebase is and how it supports much of our needs. Let us set it up:
 
@@ -44,7 +44,7 @@ firebase-tools: 8.1.1
 
 (I'm pretty sure the versions don't really matter for right now, but if something breaks, it's most likely a version issue, so stop by my office hours to debug it!)
 
-### TASK #3
+### TASK #3: Hosting your app
 
 1. Create a new React app with create-react-app script: `npx create-react-app bootcamp`. Then change directories into the new app you created: `cd bootcamp`.
 
