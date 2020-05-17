@@ -34,7 +34,7 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 1. Follow the video to create routes to the Main page, Register page, and App page (and the actual pages themselves).
 
-    * If you weren't able to catch some of my code, here are the changes I've made so far: [link](https://github.com/harvard-datamatch/bootcamp/commit/6e375f1db7f49ba516245b80331b9ae133c0bebc). You'll want to look on the right side for my changes.
+    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6e375f1db7f49ba516245b80331b9ae133c0bebc). You'll want to look on the right side for my changes.
 
 1. Write some CSS! Spice up your page however you want.
 
@@ -74,7 +74,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use [this](https://react-redux-firebase.com/#use) as a guide to this part.
 
-    * If you weren't able to catch some of my code, you can find my changes for this part here: **Insert link**
+    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57f56d4ce7c3d78f78414a6c4ae9d78f9fa8e10d)
 
 ## User Authentication
 
