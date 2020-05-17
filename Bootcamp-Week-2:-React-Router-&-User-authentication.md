@@ -10,7 +10,7 @@ Below is a "transcript" of the major steps of the coding, so you can easily come
 
 ## React Router
 
-Link to Video on React Router: **Insert Link**
+Link to Video on React Router: [Video](https://harvard.zoom.us/rec/share/4pNpIL_Q5mZJfrPA-EHOWr88BrTlaaa80CNIq_EKzflIVI2RDtYFQzVj3HzMTjg?startTime=1589680060000)
 
 The easiest way to add multiple pages to your React application is to use a router; a router takes in requests from the user (the specific path/link the user wants) and dynamically renders the correct page (read React component) for the user.
 
