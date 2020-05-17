@@ -82,6 +82,12 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 I know originally, I was going to cover user authentication this week, but it seemed better fitting for a later time!
 
+## Once you're done
+
+Fill out this form when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+
+Form link: **Insert link**
+
 ## Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
