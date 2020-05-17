@@ -4,6 +4,8 @@ This week, we will be working on expanding our basic React application to allow 
 
 I've split up the video into many parts, so it is manageable to watch and go through. It may feel like a lot more material this week, but it's because last week's material was majority the React tutorial. This week and in the future, there'll be much more of me "lecturing" and live programming as there aren't as structured tutorials/curriculum around these topics.
 
+There are two videos this week: [React Router](https://harvard.zoom.us/rec/share/4pNpIL_Q5mZJfrPA-EHOWr88BrTlaaa80CNIq_EKzflIVI2RDtYFQzVj3HzMTjg?startTime=1589680060000) and [React-Redux-Firebase](https://harvard.zoom.us/rec/share/ovx-KIjX6HxOSI3B53HzcYwbG621X6a82nIcqPEMmk2Cl8-bvo2ihJQ866c3eAC2?startTime=1589756246000)
+
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
@@ -40,7 +42,7 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 ## Setting up Firebase
 
-Link to Video on React/Firebase (and Redux) connection: **Insert link**
+Link to Video on React/Firebase (and Redux) connection: [Video](https://harvard.zoom.us/rec/share/ovx-KIjX6HxOSI3B53HzcYwbG621X6a82nIcqPEMmk2Cl8-bvo2ihJQ866c3eAC2?startTime=1589756246000)
 
 There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
 
@@ -91,3 +93,5 @@ Form link: https://forms.gle/NnozWxY5ET6QD4CC9
 ## Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
+
+Want to learn more about Redux? https://redux.js.org/introduction/getting-started
