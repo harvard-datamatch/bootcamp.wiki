@@ -67,3 +67,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 ### TASK #2
 
 ## User Authentication
+
+## Resources
+
+More on React Router: https://reacttraining.com/react-router/web/guides/quick-start
