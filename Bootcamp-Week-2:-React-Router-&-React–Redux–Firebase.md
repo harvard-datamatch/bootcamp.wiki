@@ -84,9 +84,9 @@ Originally, I was going to cover user authentication this week, but it seemed be
 
 ## Once you're done
 
-Fill out this form when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/NnozWxY5ET6QD4CC9) when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
 
-Form link: **Insert link**
+Form link: https://forms.gle/NnozWxY5ET6QD4CC9
 
 ## Resources
 
