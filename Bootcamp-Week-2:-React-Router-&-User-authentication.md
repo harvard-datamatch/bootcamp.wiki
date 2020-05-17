@@ -65,3 +65,5 @@ The `react-redux-firebase` package is a wrapper around how we communicate with F
 Moreover, what is Redux? In simple terms, you can think of it as a global state manager. Each component has its own individual state, but with Redux, you can keep a global state with which each component has access to. When we take data from Firebase, we store it locally in our app and Redux is where we store it; that's why Redux is called a global **STORE**. We don't really need to know how Redux works, since again a lot of it is abstracted away for us.
 
 ### TASK #2
+
+## User Authentication
