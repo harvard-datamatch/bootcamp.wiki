@@ -44,6 +44,8 @@ Link to Video on React/Firebase (and Redux) connection: **Insert link**
 
 There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
 
+### TASK #2
+
 1. Install Firebase for our React app: `npm install --save firebase`
 
 1. Go to Firebase to register your app. Then copy the config to your `index.js` file.
@@ -66,7 +68,7 @@ The `react-redux-firebase` package is a wrapper around how we communicate with F
 
 Moreover, what is Redux? In simple terms, you can think of it as a global state manager. Each component has its own individual state, but with Redux, you can keep a global state with which each component has access to. When we take data from Firebase, we store it locally in our app and Redux is where we store it; that's why Redux is called a global **STORE**. We don't really need to know how Redux works, since again a lot of it is abstracted away for us.
 
-### TASK #2
+### TASK #3
 
 1. Install the following packages: `npm install --save redux react-redux-firebase`
 
