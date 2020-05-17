@@ -1,4 +1,4 @@
-This week, we will be working on expanding our basic React application to allow for multiple pages and implementing basic user authentication (user sign-up, login, confirming email, etc.). As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
+This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
 
 ## Video
 
@@ -42,7 +42,7 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 Link to Video on React/Firebase (and Redux) connection: **Insert link**
 
-Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application.
+There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
 
 1. Install Firebase for our React app: `npm install --save firebase`
 
@@ -78,14 +78,8 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 ## User Authentication
 
-Link to Video on Implementing User Authentication: **Insert link**
-
-Now, that we have all of Firebase + React set-up, phew! We can actually implement registering/signing-up a new user.
-
-### TASK #3
+I know originally, I was going to cover user authentication this week, but it seemed better fitting for a later time!
 
 ## Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
-
-Docs on React-Redux-Firebase Auth: https://react-redux-firebase.com/docs/auth.html
