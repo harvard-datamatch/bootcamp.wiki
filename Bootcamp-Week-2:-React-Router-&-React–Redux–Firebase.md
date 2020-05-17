@@ -80,7 +80,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 ## User Authentication
 
-I know originally, I was going to cover user authentication this week, but it seemed better fitting for a later time!
+Originally, I was going to cover user authentication this week, but it seemed better fitting for a later time! Stay tuned.
 
 ## Once you're done
 
