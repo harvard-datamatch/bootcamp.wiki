@@ -34,13 +34,13 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 1. Follow the video to create routes to the Main page, Register page, and App page (and the actual pages themselves).
 
-    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6e375f1db7f49ba516245b80331b9ae133c0bebc). You'll want to look on the right side for my changes.
+    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6e375f1db7f49ba516245b80331b9ae133c0bebc). You'll want to at the green highlighted changes, the code that I added.
 
 1. Write some CSS! Spice up your page however you want.
 
 ## Setting up Firebase
 
-Link to Video on React/Firebase connection: **Insert link**
+Link to Video on React/Firebase (and Redux) connection: **Insert link**
 
 Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application.
 
@@ -74,9 +74,11 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use [this](https://react-redux-firebase.com/#use) as a guide to this part.
 
-    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57f56d4ce7c3d78f78414a6c4ae9d78f9fa8e10d)
+    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57f56d4ce7c3d78f78414a6c4ae9d78f9fa8e10d). You'll want to look at the green highlighted changes, the code I added.
 
 ## User Authentication
+
+Link to Video on Implementing User Authentication: **Insert link**
 
 Now, that we have all of Firebase + React set-up, phew! We can actually implement registering/signing-up a new user.
 
