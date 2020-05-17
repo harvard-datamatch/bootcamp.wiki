@@ -85,3 +85,5 @@ Now, that we have all of Firebase + React set-up, phew! We can actually implemen
 ## Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
+
+Docs on React-Redux-Firebase Auth: https://react-redux-firebase.com/docs/auth.html
