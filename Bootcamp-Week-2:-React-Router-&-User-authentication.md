@@ -72,7 +72,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 1. Install the Redux DevTools Extension (optional, but super helpful!!!). I use it a lot to explain things, but it's just a really nice way to visualize everything. http://extension.remotedev.io/#installation
 
-1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use [this](https://react-redux-firebase.com/#use) as a guide to this part.
+1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use the [Getting Started](https://react-redux-firebase.com/docs/getting_started.html) section from the React-Redux-Firebase docs as a guide to this part.
 
     * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57f56d4ce7c3d78f78414a6c4ae9d78f9fa8e10d). You'll want to look at the green highlighted changes, the code I added.
 
