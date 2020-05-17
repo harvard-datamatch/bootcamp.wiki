@@ -70,7 +70,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 ### TASK #3
 
-1. Install the following packages: `npm install --save redux react-redux-firebase`
+1. Install the following packages: `npm install --save redux react-redux react-redux-firebase`
 
 1. Install the Redux DevTools Extension (optional, but super helpful!!!). I use it a lot to explain things, but it's just a really nice way to visualize everything. http://extension.remotedev.io/#installation
 
