@@ -40,7 +40,7 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 ## Setting up Firebase
 
-Link to Video on React/Firebase connection and Firebase Authentication: **Insert link**
+Link to Video on React/Firebase connection: **Insert link**
 
 Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application.
 
