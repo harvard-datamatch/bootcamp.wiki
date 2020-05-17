@@ -2,13 +2,15 @@ This week, we will be working on expanding our basic React application to allow 
 
 ## Video
 
-You can find the video link for this week here: **Insert link**
+I've split up the video into many parts, so it is manageable to watch and go through. It may feel like a lot more material this week, but it's because last week's material was majority the React tutorial. This week and in the future, there'll be much more of me "lecturing" and live programming as there aren't as structured tutorials/curriculum around these topics.
 
-You can find the slides here: **Insert link**
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 ## React Router
+
+Link to Video on React Router: **Insert Link**
 
 The easiest way to add multiple pages to your React application is to use a router; a router takes in requests from the user (the specific path/link the user wants) and dynamically renders the correct page (read React component) for the user.
 
