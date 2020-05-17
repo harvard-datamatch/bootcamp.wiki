@@ -36,9 +36,9 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 1. Write some CSS! Spice up your page however you want.
 
-## Setting up Firebase and React-Redux-Firebase
+## Setting up Firebase
 
-Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application and to turn on Firebase user authentication.
+Once again, Firebase proves worthy, so we will be using Firebase for our user authentication! There is some setup necessary to connect Firebase to our React Application.
 
 1. Install Firebase for our React app: `npm install --save firebase`
 
@@ -55,3 +55,11 @@ Once again, Firebase proves worthy, so we will be using Firebase for our user au
 
     firebase.initializeApp(firebaseConfig);
     ```
+
+## Connecting Firebase and React with React-Redux-Firebase package
+
+The `react-redux-firebase` package is a wrapper around how we communicate with Firebase, whether its the database, authentication, etc. It **abstracts** away a lot of the nasty stuff and leaves us with simple functions that we can call to interact with Firebase.
+
+Moreover, what is Redux? In simple terms, you can think of it as a global state manager. Each component has its own individual state, but with Redux, you can keep a global state with which each component has access to. When we take data from Firebase, we store it locally in our app and Redux is where we store it; that's why Redux is called a global **STORE**. We don't really need to know how Redux works, since again a lot of it is abstracted away for us.
+
+### TASK #2
