@@ -22,6 +22,8 @@ Yes, it may seem a lot, but it is **worth it** every bit. This will be the major
 
 Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, do it!
 
+* I recommend [VS Code](https://code.visualstudio.com/) as a code editor, for those who are starting out.
+
 * You only need to do up to the "Adding Time Travel" section; you do **not** need to do the "Adding Time Travel" section. It is optional!
 
 * I understand that this tutorial may be a little complicated, so next week, we will really focus on React (components, state, etc.) concepts and coding.
