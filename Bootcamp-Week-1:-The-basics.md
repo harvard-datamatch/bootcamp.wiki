@@ -16,6 +16,8 @@ The BEST way to introduce React is with Facebook's own tutorial: [https://reactj
 
 Yes, it may seem a lot, but it is **worth it** every bit. This will be the majority of the work for this week.
 
+**If you have trouble setting up your local development environment, please come out to my office hours to get help! It's imperative this step works for the remaining of the bootcamp.**
+
 ### TASK #1
 
 Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should use **Setup Option 2**, where you set up your own local development environment. Don't just read the tutorial, do it!
