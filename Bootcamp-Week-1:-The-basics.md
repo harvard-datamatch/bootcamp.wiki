@@ -1,4 +1,4 @@
-With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully. This is why week 1 may seem the most boring week of bootcamp (yet super important!), so let's get right into it.
+With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully. It is also the week that you may learn new things for the first time, so it's gonna be the toughest week to get through. I'll be trying to host office hours every day this week, so if you're have trouble, just swing by one of my office hours or ask me via email or Slack.
 
 ## Video
 
@@ -26,7 +26,7 @@ Do the React [tutorial](https://reactjs.org/tutorial/tutorial.html). You should 
 
 * You only need to do up to the "Adding Time Travel" section; you do **not** need to do the "Adding Time Travel" section. It is optional!
 
-* I understand that this tutorial may be a little complicated, so next week, we will really focus on React (components, state, etc.) concepts and coding.
+* Note: I understand that this tutorial may be a little complicated and may be difficult to understand everything first time through, so next week, we will really focus on React (components, state, etc.) concepts and coding.
 
 ## Setting up Firebase Project
 
