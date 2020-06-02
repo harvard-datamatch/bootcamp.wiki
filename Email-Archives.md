@@ -1,4 +1,19 @@
+Official Start to Datamatch Web Bootcamp! (6/1/2020)
 
+Hi all,
+
+Hope your summer has been well, and happy July! Datamatch's bootcamp has officially started this week 🎉 . The first week's material has been posted already: https://github.com/harvard-datamatch/bootcamp/wiki/Bootcamp-Week-1:-The-basics
+
+Two exciting, new things to introduce:
+
+1. Office Hours!  Need some help debugging? Stumped on how to proceed on an implementation? Come out to one of the office hours to get help, ask questions, or just hangout! The office hours time can be found on this calendar: https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles. Each event has a Zoom link, which will be activated close to the meeting time. Let me know if you can't make any of the office hours (I have a slot every day of 1-2 hours).
+
+2. Slack - I want to build a community where people can share issues/errors communally and help each other out. It's also a place to hangout and talk about cool projects you're working on over the summer, etc. You can join via this link: https://join.slack.com/t/datamatchwebbootcamp/shared_invite/zt-ev1i2t6s-cT6inQ5QM7xZ9TgASbvbSQ. Introduce yourself, I really want to get to know each one of you!
+
+Finally, if you missed an email or are not sure if you missed an email, I created an email archive on the bootcamp GitHub, so you can always find previous emails: https://github.com/harvard-datamatch/bootcamp/wiki/Email-Archives
+
+Best,
+Joshua
 
 ***
 
