@@ -19,5 +19,9 @@ Every week, there will be a handful of tasks required to finish that week's mate
 ## Getting help
 I will be hosting "office hours," where people can drop in and ask questions about tasks, bugs, conceptual misunderstandings or confusions, any questions in general or to just hang out! You can also reach me via email and on Slack.
 
+Office hours calendar: https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles
+
+Join the Slack: https://join.slack.com/t/datamatchwebbootcamp/shared_invite/zt-ev1i2t6s-cT6inQ5QM7xZ9TgASbvbSQ
+
 ## What is Datamatch?
 Read more about it on our website [http://datamatch.me/](http://datamatch.me/)!
