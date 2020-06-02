@@ -21,5 +21,7 @@ I will be hosting "office hours," where people can drop in and ask questions abo
 
 Office hours calendar: https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles
 
+Join the Slack: https://join.slack.com/t/datamatchwebbootcamp/shared_invite/zt-ev1i2t6s-cT6inQ5QM7xZ9TgASbvbSQ
+
 ## What is Datamatch?
 Read more about it on our website [http://datamatch.me/](http://datamatch.me/)!
