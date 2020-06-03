@@ -32,7 +32,8 @@ We are now going to implement the first part of the CardEditor component, focusi
 ### TASK #2
 Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
 
-### Additional (Optional, but Helpful) Resources
+### Additional Resources
+(Optional, but Helpful)
 * Using the map function with lists in React: https://reactjs.org/docs/lists-and-keys.html and optional section of last week's React [tutorial](https://reactjs.org/tutorial/tutorial.html#showing-the-past-moves)
 * Difference between uncontrolled and controlled inputs: https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
 * Using controlled components/inputs in forms: https://reactjs.org/docs/forms.html#controlled-components
@@ -48,6 +49,7 @@ Welcome to the last video, kudos for making it this far! We'll be implementing t
 Follow the video for the implementation of the final part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
 
 ### Additional Resources
+(Optional, but Helpful)
 * Conditional Rendering deep dive: https://reactjs.org/docs/conditional-rendering.html
 
 ## TASK #4
