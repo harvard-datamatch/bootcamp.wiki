@@ -85,4 +85,4 @@ Fill out this [form](https://forms.gle/m1qe1AT3aHrbe9oc9) when you're done! It'l
 Form link: https://forms.gle/m1qe1AT3aHrbe9oc9
 
 ## Credits/Resources
-https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
+Task #3 is adapted from https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
