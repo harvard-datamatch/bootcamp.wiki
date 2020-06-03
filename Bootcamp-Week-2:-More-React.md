@@ -52,7 +52,7 @@ Follow the video for the implementation of the final part of the CardEditor comp
 (optional, but helpful)
 * Conditional Rendering deep dive: https://reactjs.org/docs/conditional-rendering.html
 
-## TASK #4
+## TASK #4: Implement the CardViewer component
 Now, it's your turn to implement the CardViewer component! Take a look at this Quizlet set: https://quizlet.com/55069898/flashcards for guidance/inspiration. Here are the guidelines/specifications to what you'll be implementing:
 
 1. Show the front side first, and when you click the flashcard, it'll flip to the back side (and vice versa).
@@ -67,7 +67,7 @@ Moreover, we need to fix the following bug in the CardEditor component:
 
 If you have any questions, clarifications, etc., email me, Slack me, or come out to my [office hours](https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles) (times in Pacific time)!
 
-## Additional (totally optional) tasks
+### Additional (totally optional) tasks
 I've created a bunch of additional tasks that I think are interesting to implement. I've also noted their difficulty: easy, medium, or hard. So, make sure to keep that in mind before trying to implement an additional task. Feel free to run ideas by me also!
 
 In the CardEditor component:
