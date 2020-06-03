@@ -54,10 +54,35 @@ Follow the video for the implementation of the final part of the CardEditor comp
 
 ## TASK #4
 Now, it's your turn to implement the CardViewer component! Take a look at this Quizlet set: https://quizlet.com/55069898/flashcards for guidance/inspiration. Here are the guidelines/specifications to what you'll be implementing:
-1. 
+
+1. Show the front side first, and when you click the flashcard, it'll flip to the back side (and vice versa).
+
+1. Have two buttons for going to the next card and to the previous card. The next card button should be disabled when you reach the last card, and similarly the previous card button should be disabled at the first card.
+
+1. Create a progress bar (doesn't need to be fancy). Just needs to say the index of the card out of the total number of cards, like "Card 3/20," which represents the 3rd card out of 20 cards.
+
+Moreover, we need to fix the following bug in the CardEditor component:
+
+1.  Disallow cards with empty fronts or empty backs. You might want to look at the `.trim()` function for strings, so that a flashcard with just spaces will also get rejected.
+
+If you have any questions, clarifications, etc., email me, Slack me, or come out to my [office hours](https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles) (times in Pacific time)!
 
 ## Additional (totally optional) tasks
-asdfasdfasdfasdfasdffdasdf
+I've created a bunch of additional tasks that I think are interesting to implement. I've also noted their difficulty: easy, medium, or hard. So, make sure to keep that in mind before trying to implement an additional task. Feel free to run ideas by me also!
+
+In the CardEditor component:
+
+1. (Easy) Index the cards, so it's easier to know how many cards you have, etc.
+
+1. (Medium) Make it possible to edit cards in place. You should keep the add card functionality, but for existing cards, you should be able to just edit them in the table. Something like this: https://quizlet.com/create-set
+
+1. (Hard) Implement a drag-drop re-ordering mechanism for the cards. Tip: would try Google searching for an existing package or existing solution and try to adapt it to your code.
+
+In the CardViewer component:
+
+1. (Medium) Add a randomize button that randomizes the order in which the cards are shown.
+
+1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons.
 
 ## Once you're done
 
