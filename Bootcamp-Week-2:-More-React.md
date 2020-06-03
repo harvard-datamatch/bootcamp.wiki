@@ -18,7 +18,7 @@ Link to Part 1: **insert Video link**
 
 The first thing we're going to do this week is review some React concepts. So, go ahead and watch the video; it's the shorter one out of the three. It also introduces the two parts of the flashcards application we are implementing this week. You will also get a peak at how React hooks into the HTML to dynamically change the contents of the HTML/webpage.
 
-## Task 1
+### TASK #1
 1. Follow the video to review React concepts.
 1. Clean up our codebase, deleting unnecessary files and removing extraneous code, to prepare for the next videos where we will start implementing the flashcards application.
     * If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
