@@ -82,7 +82,7 @@ In the CardViewer component:
 
 1. (Medium) Add a randomize button that randomizes the order in which the cards are shown.
 
-1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons.
+1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons. Might want to look at `onKeyPress` or `onKeyDown`.
 
 ## Once you're done
 
