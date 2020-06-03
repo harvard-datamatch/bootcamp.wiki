@@ -27,6 +27,16 @@ The first thing we're going to do this week is review some React concepts. So, g
 
 Link to Part 2: **insert Video link**
 
+We are now going to implement the first part of the CardEditor component, focusing on rendering the flashcards in a table first (using the map function) and then creating controlling inputs to add new flashcards so that we have control over their state.
+
+### TASK #2
+Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
+
+### Additional Resources
+* Using the map function with lists in React: https://reactjs.org/docs/lists-and-keys.html and optional section of last week's React [tutorial](https://reactjs.org/tutorial/tutorial.html#showing-the-past-moves)
+* Difference between uncontrolled and controlled inputs: https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
+* Using controlled components/inputs in forms: https://reactjs.org/docs/forms.html#controlled-components
+
 ## Button onClick & Conditional Rendering
 
 Link to Part 3: **insert Video link**
