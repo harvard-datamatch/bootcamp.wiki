@@ -1,5 +1,3 @@
-**Anything on this page may change and is being constantly revised, please hold off on working through the material before it's finalized otherwise it may be frustrating**
-
 For the remaining weeks of the bootcamp, we will work towards building a flashcards application, like [Quizlet](https://quizlet.com/). The React tutorial may have been a lot in one go for many of you, so this week we're going to try to solidify your foundations of React. Make sure you are in the Slack (link [here](https://github.com/harvard-datamatch/bootcamp/wiki#getting-help)) to get reminders about office hours!
 
 This week's material is much more involved and a lot more open-ended! Feel free to use the Slack, the #week2 channel to ask questions and also collaborate with each other: sharing ideas, bugs, errors, etc. There is no "honor code" or whatever, but copying code from each other will defeat the purpose of doing this bootcamp at all.
@@ -8,31 +6,34 @@ This week's material is much more involved and a lot more open-ended! Feel free 
 
 I've split up the video into many parts, so it is manageable to watch and easier to digest. It may feel like a lot more material this week, but it's because last week's material was majority the React tutorial. This week and future weeks, there won't be written tutorials and much more of me "lecturing," explaining concepts, and live programming.
 
-You can find the video link for this week here: **insert Video link**
+You can find the video link for this week here:
+* [Part 1](https://harvard.zoom.us/rec/play/6cF7I-H9qzw3H9CUsASDAv5-W9S_KamshyBN8_JbyEbhUXgLMFf0N-YVM7BPISIaPVsklUAuogQKvxTr?startTime=1590967389000)
+* [Part 2](https://harvard.zoom.us/rec/play/vsUlf7ys-2g3GofH5QSDAvUsW9W-LKqshCUdqaZbzh20AiFQO1emZrEVYrdwVYkZbxHfQB0IRI-qQ6Xc?autoplay=true&startTime=1590990447000)
+* [Part 3](https://harvard.zoom.us/rec/play/tZN8IbyhqjM3HIWTtgSDAfV_W9S8La-s1SdK_qYFzxnjAHkEZFCgNLBHZgw6kioN0E3ZQxkYn8Cs4wM?autoplay=true&startTime=1591071239000)
 
-You can find the slides here: **insert Slides link**
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1z4DyAoMKNIGowHxTASTfeCpPRAZ4OqN-t5KkNVk_M7A/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 ## Review of React concepts
 
-Link to Part 1: **insert Video link**
+Link to Part 1: [Video](https://harvard.zoom.us/rec/play/6cF7I-H9qzw3H9CUsASDAv5-W9S_KamshyBN8_JbyEbhUXgLMFf0N-YVM7BPISIaPVsklUAuogQKvxTr?startTime=1590967389000)
 
 The first thing we're going to do this week is review some React concepts. So, go ahead and watch the video; it's the shorter one out of the three. It also introduces the two parts of the flashcards application we are implementing this week. You will also get a peak at how React hooks into the HTML to dynamically change the contents of the HTML/webpage.
 
 ### TASK #1
 1. Follow the video to review React concepts.
 1. Clean up our codebase, deleting unnecessary files and removing extraneous code, to prepare for the next videos where we will start implementing the flashcards application.
-    * If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
+    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/5a39583625e3780abecc8ac4a3f53d64af1dc498). You'll want to at the green highlighted changes, the code that I added.
 
 ## Map & Controlled Components/Inputs
 
-Link to Part 2: **insert Video link**
+Link to Part 2: [Video](https://harvard.zoom.us/rec/play/vsUlf7ys-2g3GofH5QSDAvUsW9W-LKqshCUdqaZbzh20AiFQO1emZrEVYrdwVYkZbxHfQB0IRI-qQ6Xc?autoplay=true&startTime=1590990447000)
 
 We are now going to implement the first part of the CardEditor component, focusing on rendering the flashcards in a table first (using the map function) and then creating controlling inputs to add new flashcards so that we have control over their state.
 
 ### TASK #2
-Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
+Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/493c16f0fc27c6eca0065ff9a0b8bc1b0a4ab528). You'll want to at the green highlighted changes, the code that I added.
 
 ### Additional Resources
 (optional, but helpful)
@@ -43,12 +44,12 @@ Follow the video for the implementation of the first part of the CardEditor comp
 
 ## Button onClick & Conditional Rendering
 
-Link to Part 3: **insert Video link**
+Link to Part 3: [Video](https://harvard.zoom.us/rec/play/tZN8IbyhqjM3HIWTtgSDAfV_W9S8La-s1SdK_qYFzxnjAHkEZFCgNLBHZgw6kioN0E3ZQxkYn8Cs4wM?autoplay=true&startTime=1591071239000)
 
 Welcome to the last video, kudos for making it this far! We'll be implementing the add/delete buttons, which should finalize the CardEditor component for now. We also cover conditional rendering, when we have to render both the CardEditor component and CardViewer component and switch between them.
 
 ### TASK #3
-Follow the video for the implementation of the final part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: **insert Github link**. You'll want to at the green highlighted changes, the code that I added.
+Follow the video for the implementation of the final part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/ae82201393f6d11d5b65c133d9644a25bbf571ad). You'll want to at the green highlighted changes, the code that I added.
 
 ### Additional Resources
 (optional, but helpful)
@@ -90,9 +91,9 @@ Feel free to add your on pizzazz and styling, but keep the core functionality th
 
 ## Once you're done
 
-Fill out this **insert form link** when you're done! It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/kLJ75QfgTkQaeriU7) when you're done! It'll notify me to review your work and let me know you finished.
 
-Form link: **insert form link**
+Form link: https://forms.gle/kLJ75QfgTkQaeriU7
 
 ## Credits/Resources
 CardViewer component is inspired by and adapted from CS50 Beyond's React curriculum: https://cs50.harvard.edu/beyond/2019/#react
