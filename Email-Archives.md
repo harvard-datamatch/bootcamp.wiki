@@ -2,6 +2,15 @@ Official Start to Datamatch Web Bootcamp! (6/1/2020)
 
 Hi all,
 
+I failed to say that office hours are in Pacific time zone (LA timezone). The easiest way to look at the calendar is to just add it to your calendar (in the bottom-right corner, the plus sign). Sorry for the inconvenience and confusion!
+
+Best,
+Joshua
+
+***
+
+Hi all,
+
 Hope your summer has been well, and happy July! Datamatch's bootcamp has officially started this week 🎉 . The first week's material has been posted already: https://github.com/harvard-datamatch/bootcamp/wiki/Bootcamp-Week-1:-The-basics
 
 Two exciting, new things to introduce:
