@@ -84,6 +84,8 @@ In the CardViewer component:
 
 1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons. Might want to look at `onKeyPress` or `onKeyDown`.
 
+Feel free to add your on pizzazz and styling, but keep the core functionality the same. If you aren't sure if you should change something, please contact me :)
+
 ## Once you're done
 
 Fill out this **insert form link** when you're done! It'll notify me to review your work and let me know you finished.
