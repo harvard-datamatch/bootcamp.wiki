@@ -1,3 +1,5 @@
+**Soft Deadline: June 8th**
+
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully. It is also the week that you may learn new things for the first time, so it's gonna be the toughest week to get through. I'll be trying to host office hours every day this week, so if you're have trouble, just swing by one of my office hours or ask me via email or Slack.
 
 ## Video
