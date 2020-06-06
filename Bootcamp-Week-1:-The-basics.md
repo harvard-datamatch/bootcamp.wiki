@@ -60,6 +60,8 @@ firebase-tools: 8.1.1
 
 1. Install Firebase tools: `npm install -g firebase-tools`.
 
+    * Note: if this command fails, it's probably because your user doesn't have the correct write permissions. If so, run `sudo npm install -g firebase-tools`.
+
 1. Login to Firebase through the terminal: `firebase login`.
 
 1. Initialize Firebase in your React app: `firebase init`.
