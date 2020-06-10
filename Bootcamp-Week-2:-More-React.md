@@ -24,7 +24,7 @@ The first thing we're going to do this week is review some React concepts. So, g
 ### TASK #1
 1. Follow the video to review React concepts.
 1. Clean up our codebase, deleting unnecessary files and removing extraneous code, to prepare for the next videos where we will start implementing the flashcards application.
-    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/5a39583625e3780abecc8ac4a3f53d64af1dc498). You'll want to at the green highlighted changes, the code that I added.
+    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2a2cd5f05592318f809812b49c340c2183732971). You'll want to at the green highlighted changes, the code that I added.
 
 ## Map & Controlled Components/Inputs
 
@@ -33,7 +33,7 @@ Link to Part 2: [Video](https://harvard.zoom.us/rec/play/vsUlf7ys-2g3GofH5QSDAvU
 We are now going to implement the first part of the CardEditor component, focusing on rendering the flashcards in a table first (using the map function) and then creating controlling inputs to add new flashcards so that we have control over their state.
 
 ### TASK #2
-Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/493c16f0fc27c6eca0065ff9a0b8bc1b0a4ab528). You'll want to at the green highlighted changes, the code that I added.
+Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/d96f7ae787af6756a2a181c013bbaa61952361eb). You'll want to at the green highlighted changes, the code that I added.
 
 ### Additional Resources
 (optional, but helpful)
@@ -49,7 +49,7 @@ Link to Part 3: [Video](https://harvard.zoom.us/rec/play/tZN8IbyhqjM3HIWTtgSDAfV
 Welcome to the last video, kudos for making it this far! We'll be implementing the add/delete buttons, which should finalize the CardEditor component for now. We also cover conditional rendering, when we have to render both the CardEditor component and CardViewer component and switch between them.
 
 ### TASK #3
-Follow the video for the implementation of the final part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/ae82201393f6d11d5b65c133d9644a25bbf571ad). You'll want to at the green highlighted changes, the code that I added.
+Follow the video for the implementation of the final part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/55957ddcfc31251e3ab4377822ca528b46374121). You'll want to at the green highlighted changes, the code that I added.
 
 ### Additional Resources
 (optional, but helpful)
