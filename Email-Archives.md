@@ -1,3 +1,29 @@
+Datamatch Bootcamp Week 2 Material (6/7/2020)
+
+Hi all,
+
+Welcome back to Datamatch's Web Bootcamp Week 2! I'm super excited to start building our Quizlet-like flashcards application and solidifying our React knowledge. Not to give anything away, but the material this week is much more open-ended and hopefully more stimulating than copy+pasting from a tutorial. Because it is more open-ended, you may want to start on the material early so you have enough time to ask questions.
+
+Couple reminders:
+1. Slack - join the slack! Introduce yourself, get to know other bootcampers, and ask questions. I've also created a #week2 channel, where people can bounce ideas off each other about the many optional, additional tasks for this week's material.
+
+2. Office hours - I anticipate this week's material to be more difficult. So, I've set office hours for this week already in this calendar. Let me know if all the times don't work for you, and I'm sure we can work something out.
+
+3. Week 1 material - soft deadline is Monday night (whatever timezone you are in). Make sure to submit the form, so I can take a look at your work! This is a soft deadline (and is really just to help keep me accountable with getting material out for the next week). However, just do let me know if you'll need more time, so I can remember to look through your submission.
+
+As usual, feel free to email/Slack me if you have any questions, concerns, or suggestions!
+
+Best,
+Joshua
+
+P.S. if you want to be removed from this mailing list, just let me know!
+
+I failed to link the material, but here it is! https://github.com/harvard-datamatch/bootcamp/wiki/Bootcamp-Week-2:-More-React
+
+In general, the material can be found on the wiki: https://github.com/harvard-datamatch/bootcamp/wiki, with the different pages on the right sidebar.
+
+***
+
 Official Start to Datamatch Web Bootcamp! (6/1/2020)
 
 Hi all,
