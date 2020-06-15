@@ -77,7 +77,7 @@ In the CardEditor component:
 
 1. (Easy) Index the cards, so it's easier to know how many cards you have, etc.
 
-1. (Medium) Make it possible to edit cards in place. You should keep the add card functionality, but for existing cards, you should be able to just edit them in the table. Something like this: https://quizlet.com/create-set
+1. (Medium-Hard) Make it possible to edit cards in place. You should keep the add card functionality, but for existing cards, you should be able to just edit them in the table. Something like this: https://quizlet.com/create-set
 
 1. (Hard) Implement a drag-drop re-ordering mechanism for the cards. Tip: would try Google searching for an existing package or existing solution and try to adapt it to your code.
 
