@@ -68,7 +68,9 @@ Now, it's your turn to implement the CardViewer component! Take a look at this Q
 
 Moreover, we need to fix the following bug in the CardEditor component:
 
-1.  Disallow cards with empty fronts or empty backs. You might want to look at the `.trim()` function for strings, so that a flashcard with just spaces will also get rejected.
+1. Disallow cards with empty fronts or empty backs. You might want to look at the `.trim()` function for strings, so that a flashcard with just spaces will also get rejected.
+
+1. (Optional, for future iterations) Prevent user from going to CardViewer if all cards are removed in the CardEditor.
 
 If you have any questions, clarifications, etc., email me, Slack me, or come out to my [office hours](https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles) (times in Pacific time)!
 
