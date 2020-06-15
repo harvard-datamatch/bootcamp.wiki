@@ -1,3 +1,25 @@
+Datamatch Bootcamp Week 3 Material (6/14/2020)
+
+Hi all,
+
+Welcome back to Datamatch's Web Bootcamp Week 3! We are almost halfway through. Week 3's material is much more conceptually focused, so you probably won't be coding as much as week 2's material. Link to Week 3 material: https://github.com/harvard-datamatch/bootcamp/wiki/Bootcamp-Week-3:-React-Router-&-React%E2%80%93Redux%E2%80%93Firebase
+
+Couple reminders:
+1. Office hours - As usual,  I've set office hours for this week already in this calendar. Let me know if all the times don't work for you, and I'm sure we can work something out.
+
+2. Week 2 material - soft deadline is Monday night (whatever timezone you are in). Make sure to submit the form, so I can take a look at your work! This is a soft deadline (and is really just to help keep me accountable with getting material out for the next week). However, just do let me know if you'll need more time, so I can remember to look through your submission.
+
+I will be releasing Week 2 solutions tomorrow after the soft deadline.
+
+As usual, feel free to email/Slack me if you have any questions, concerns, or suggestions!
+
+Best,
+Joshua
+
+P.S. if you want to be removed from this mailing list, just let me know!
+
+***
+
 Datamatch Bootcamp Week 2 Material (6/7/2020)
 
 Hi all,
