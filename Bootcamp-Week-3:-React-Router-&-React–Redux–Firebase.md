@@ -6,8 +6,8 @@ This week, we will be working on expanding our basic React application to allow 
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* [React Router]()
-* [React-Redux-Firebase]()
+* [React Router](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
+* [React-Redux-Firebase](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
 
@@ -23,7 +23,7 @@ After each week's material, I will try to post a video explaining the solutions 
 
 ## React Router
 
-Link to Video on React Router: [Video]()
+Link to Video on React Router: [Video](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
 
 The easiest way to add multiple pages to your React application is to use a router; a router takes in requests from the user (the specific path/link the user wants) and dynamically renders the correct page (read React component) for the user.
 
@@ -65,7 +65,7 @@ Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-st
 
 ## Setting up Firebase
 
-Link to Video on React/Firebase (and Redux) connection: [Video]()
+Link to Video on React/Firebase (and Redux) connection: [Video](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
 
 There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
 
