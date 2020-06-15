@@ -111,6 +111,6 @@ Want to learn more about Redux? https://redux.js.org/introduction/getting-starte
 
 ## Once you're done
 
-Fill out this [form]() when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/SgYMy3gGYhGyrZM78) when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
 
-Form link: **Insert form link**
+Form link: https://forms.gle/SgYMy3gGYhGyrZM78
