@@ -13,6 +13,13 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/1r
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
+## Week 2 Solution
+
+After each week's material, I will try to post a video explaining the solutions to the required tasks. For right now, here's the solution code:
+* Changes I made: [](https://github.com/harvard-datamatch/bootcamp/commit/7a83f3f3c02ab001c56bcf097af3bef2d6d1e1e5)
+* CardViewer.js file: [](https://github.com/harvard-datamatch/bootcamp/blob/week2-solution/src/CardViewer.js)
+* If you want to browse everything else from that week: [](https://github.com/harvard-datamatch/bootcamp/tree/week2-solution/)
+
 ## React Router
 
 Link to Video on React Router: [Video]()
