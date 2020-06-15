@@ -85,7 +85,7 @@ In the CardViewer component:
 
 1. (Medium) Add a randomize button that randomizes the order in which the cards are shown.
 
-1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons. Might want to look at `onKeyPress` or `onKeyDown`.
+1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons. Here's a hint: https://stackoverflow.com/questions/37440408/how-to-detect-esc-key-press-in-react-and-how-to-handle-it/46123962 (requires component lifecycle functions).
 
 Feel free to add your on pizzazz and styling, but keep the core functionality the same. If you aren't sure if you should change something, please contact me :)
 
