@@ -1,5 +1,3 @@
-# This page is still under construction; please hold off on starting the material until it's finalized :)
-
 This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
 
 ## Video
@@ -14,6 +12,8 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/1r
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 ## Week 2 Solution
+
+**Will be releasing after week 2's soft deadline**
 
 After each week's material, I will try to post a video explaining the solutions to the required tasks. For right now, here's the solution code:
 * Video link to come soon
