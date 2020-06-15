@@ -1,6 +1,6 @@
 # This page is still under construction; please hold off on starting the material until it's finalized :)
 
-This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
+This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
 
 ## Video
 
@@ -16,6 +16,7 @@ Below is a "transcript" of the major steps of the coding, so you can easily come
 ## Week 2 Solution
 
 After each week's material, I will try to post a video explaining the solutions to the required tasks. For right now, here's the solution code:
+* Video link to come soon
 * Changes I made: [](https://github.com/harvard-datamatch/bootcamp/commit/7a83f3f3c02ab001c56bcf097af3bef2d6d1e1e5)
 * CardViewer.js file: [](https://github.com/harvard-datamatch/bootcamp/blob/week2-solution/src/CardViewer.js)
 * If you want to browse everything else from that week: [](https://github.com/harvard-datamatch/bootcamp/tree/week2-solution/)
