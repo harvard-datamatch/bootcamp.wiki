@@ -6,10 +6,10 @@ This week, we will be working on expanding our basic React application to allow 
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* Video 1 link
-* Video 2 link
+* [React Router]()
+* [React-Redux-Firebase]()
 
-You can find the slides here: [Slides]()
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
@@ -41,17 +41,25 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 ### TASK #1: Homepage
 
-Blah blah written homepage task
+You are going to implement a Homepage component to be the `/` route/path for our application. A brief outline in words what needs to be done:
+
+1. Create a new file `Homepage.js`, create a `Homepage` component, and export it, just like how we did it with the other components before. Decide if we should use a functional or class component (it doesn't really matter).
+
+1. Add two links to be rendered, one linking to `/viewer` and the other linking to `/editor`.
+
+1. Finally, add the `/` route to `App.js` and make it render the `Homepage` component, imported from `Homepage.js`.
+
+Come out to my office hours, if this still doesn't make sense, or email/Slack me with questions!
+
+### Resources
+
+Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
 
 ## Setting up Firebase
 
 Link to Video on React/Firebase (and Redux) connection: [Video]()
 
 There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
-
-### Resources
-
-Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
 
 ### TASK #2
 
