@@ -45,7 +45,7 @@ The easiest way to add multiple pages to your React application is to use a rout
 
 1. Follow the video to change the CardEditor and CardViewer components to be rendered on different routes/URL paths.
 
-    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/e9a4037880afb7e422ec0c52ad85dfeffad60ba9). You'll want to at the green highlighted changes, the code that I added.
+    * If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/fbcce89a5d30d71cb684605d3335fc4d45be6aff). You'll want to at the green highlighted changes, the code that I added.
 
 ### TASK #1: Homepage
 
@@ -87,7 +87,7 @@ There is some setup necessary to connect Firebase to our React Application. (We 
     firebase.initializeApp(firebaseConfig);
     ```
 
-    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2f8d04c546c52b383350313d3aff0c54e4bca69c). You'll want to look at the green highlighted changes, the code I added.
+    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/83c32492e5050d6aece045b47d4ed3119b87f56b). You'll want to look at the green highlighted changes, the code I added.
 
 ## Connecting Firebase and React with React-Redux-Firebase package
 
@@ -103,7 +103,7 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 
 1. Follow the video to initialize React-Redux-Firebase and connect to React app. I use the [Getting Started](https://react-redux-firebase.com/docs/getting_started.html) section from the React-Redux-Firebase docs as a guide to this part.
 
-    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/c57281f39764825bfccae2dfea497cd0341ce758). You'll want to look at the green highlighted changes, the code I added.
+    * If you weren't able to catch some of my code, you can find my changes for this part here: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/fa9557ae42616a76a8c348a8366920e1205c3ee3). You'll want to look at the green highlighted changes, the code I added.
 
 ### Resources
 
