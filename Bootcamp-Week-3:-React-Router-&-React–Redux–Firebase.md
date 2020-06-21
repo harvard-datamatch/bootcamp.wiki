@@ -5,6 +5,7 @@ This week, we will be working on expanding our basic React application to allow 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
 * [React Router](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
+* [Intro to Firebase Realtime Database](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 * [React-Redux-Firebase](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
@@ -60,6 +61,22 @@ Come out to my office hours, if this still doesn't make sense, or email/Slack me
 ### Resources
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
+
+## Intro to Firebase Realtime Database
+
+Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
+
+We need a way to save flashcard data permanently and persistently in a database. We will be using Firebase Realtime Database to do this.
+
+### TASK
+
+Create 2 decks of flashcards with 5 cards in each deck in your Firebase Realtime Database. All your sets of flashcards should go under the same `flashcards` path. You will also need to come up with a key for each of your flashcards deck (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). 
+
+**Note: this task has its own submission form: https://forms.gle/BJHt6XEYibqsV87J8**
+
+### Resources
+
+* More on structuring your Firebase data: https://firebase.google.com/docs/database/web/structure-data
 
 ## Setting up Firebase
 
