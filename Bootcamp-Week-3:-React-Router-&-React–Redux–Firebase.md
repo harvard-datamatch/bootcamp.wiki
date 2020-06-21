@@ -66,7 +66,7 @@ Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-st
 
 Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 
-We need a way to save flashcard data permanently and persistently in a database. We will be using Firebase Realtime Database to do this.
+We need a way to save flashcard data permanently and persistently in a database. We will be using Firebase Realtime Database to do this! In short, Firebase Realtime Database is just a huge Javascript dictionary/object with strings, integers, and booleans as keys and values (called a JSON format).
 
 ### TASK
 
