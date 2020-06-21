@@ -72,7 +72,7 @@ We need a way to save flashcard data permanently and persistently in a database.
 
 ### TASK: Add flashcards to database
 
-Create 2 decks of flashcards with 3 cards in each deck in your Firebase Realtime Database. (I know I mentioned 5 cards per deck in the video, but feel free to do only 3 :) All your sets of flashcards should go under the same `flashcards` path. You will also need to come up with a key for both of your flashcards deck (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). 
+Create 2 decks of flashcards with 3 cards in each deck in your Firebase Realtime Database. (I know I mentioned 5 cards per deck in the video, but feel free to do only 3 :) Each deck of cards should be an array of 3 (or 5) cards, and each card should be an object that has a front and back attribute (just like the internal state in our `App` component). All your sets of flashcards should go under the same `flashcards` path. You will also need to come up with a key for both of your flashcards deck (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). 
 
 **Note: this task has its own submission form: https://forms.gle/BJHt6XEYibqsV87J8**
 
