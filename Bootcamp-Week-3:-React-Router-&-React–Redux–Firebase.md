@@ -66,11 +66,13 @@ Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-st
 
 Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 
+Link to slides: [Slides](https://docs.google.com/presentation/d/1mf_uNlE_GQ1bXQ9Ff_6b-Vr9mR0s9Cv3Mw_OZWH1uN4/edit?usp=sharing)
+
 We need a way to save flashcard data permanently and persistently in a database. We will be using Firebase Realtime Database to do this! In short, Firebase Realtime Database is just a huge Javascript dictionary/object with strings, integers, and booleans as keys and values (called a JSON format).
 
-### TASK
+### TASK: Add flashcards to database
 
-Create 2 decks of flashcards with 5 cards in each deck in your Firebase Realtime Database. All your sets of flashcards should go under the same `flashcards` path. You will also need to come up with a key for each of your flashcards deck (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). 
+Create 2 decks of flashcards with 5 cards in each deck in your Firebase Realtime Database. All your sets of flashcards should go under the same `flashcards` path. You will also need to come up with a key for both of your flashcards deck (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). 
 
 **Note: this task has its own submission form: https://forms.gle/BJHt6XEYibqsV87J8**
 
