@@ -78,7 +78,7 @@ Create 2 decks of flashcards with 5 cards in each deck in your Firebase Realtime
 
 ### Resources
 
-* More on structuring your Firebase data: https://firebase.google.com/docs/database/web/structure-data
+More on structuring your Firebase data: https://firebase.google.com/docs/database/web/structure-data
 
 ## Setting up Firebase
 
