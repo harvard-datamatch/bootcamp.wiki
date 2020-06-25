@@ -179,9 +179,9 @@ So, in our example above, the `updates` object's keys are the Firebase database 
 
 Implement the Homepage component. We've already created the data that the Homepage component needs, which is under the `/homepage` path in the Firebase Realtime Database. Now, all you have to do is retrieve that data and display each of the flashcard deck names as a Link component that takes the user to the corresponding flashcard deck in the Card Viewer. So, if a deck had name "Geometric shapes" and unique ID/key `deck1`, then the Link component should have text "Geometric shapes" and when the user clicks on the Link it should take them to the URL path `/viewer/deck1`.
 
-    * Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
+* Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
 
-    * Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
+* Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
 
 ### Additional (totally optional) Tasks
 
