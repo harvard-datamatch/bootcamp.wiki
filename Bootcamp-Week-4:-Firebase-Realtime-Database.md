@@ -175,17 +175,17 @@ this.props.firebase.update('/', updates);
 
 So, in our example above, the `updates` object's keys are the Firebase database paths that we want to update and the `updates` object's values is the new data that we want to update the database with. Finally, the last difference is the `this.props.firebase.update` call, which is called on the **root** path, which is just `'/'`, and we pass in the `updates` object.
 
-### WEEK 4 TASK
+## WEEK 4 TASK
 
 1. Implement the Homepage component. We've already created the data that the Homepage component needs, which is under the `/homepage` path in the Firebase Realtime Database. Now, all you have to do is retrieve that data and display each of the flashcard deck names as a Link component that takes the user to the corresponding flashcard deck in the Card Viewer. So, if a deck had name "Geometric shapes" and unique ID/key `deck1`, then the Link component should have text "Geometric shapes" and when the user clicks on the Link it should take them to the URL path `/viewer/deck1`.
 
-* Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
+    * Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
 
-* Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
+    * Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
 
 2. Add a description to the flashcard decks! You should add a description box to the CardEditor that allows one to describe their flashcard deck. On submission, you should save that description under a `description` attribute in the Firebase Realtime Database. Then, in the CardViewer component, underneath the name, display the description and on the Homepage, also display the description along with the deck name.
 
-* Hint: Make sure you save the description for both the `/flashcards` and `/homepage` database paths.
+    * Hint: Make sure you save the description for both the `/flashcards` and `/homepage` database paths.
 
 ### Additional (totally optional) Tasks
 
