@@ -185,8 +185,6 @@ Implement the Homepage component. We've already created the data that the Homepa
 
 ### Additional (totally optional) Tasks
 
-**Still being updated...**
-
 1. (Easy) Add a description to the flashcard decks! You should add a description box to the CardEditor that allows one to describe their flashcard deck. On submission, you should save that description under a `description` attribute in the Firebase Realtime Database. Then, in the CardViewer component, underneath the name, display the description and on the Homepage, also display the description along with the deck name.
 
     * Hint: Make sure you save the description for both the `/flashcards` and `/homepage` database paths.
