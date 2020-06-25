@@ -1,5 +1,3 @@
-# This page is still under construction and is subject to change!
-
 **Soft deadline: July 1st**
 
 This week, we will be retrieving and saving our flashcards data into Firebase Realtime Database. This allows us to have many different decks of flashcards and allow you to access saved flashcards that other people have created. This is a super exciting week to bring lots of what we've learned together, and it's a good amount of material, so try to start early! As usual, if you're stumped, try to come out to one of my office hours to ask questions.
@@ -7,17 +5,13 @@ This week, we will be retrieving and saving our flashcards data into Firebase Re
 ## Video
 
 I've split up the videos into as reasonable as possible parts and tried to keep them concise, but there's just a lot of material and so there are longer videos this week. Videos are also linked below in their respective sections.
-
 * Higher-order Components Introduction
-  * [withRouter]()
-  * [connect]()
-  * [firebaseConnect]()
-
-* [CardViewer component]()
-
-* [CardEditor component]()
-
-* [Homepage]()
+  * [withRouter](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000)
+  * [connect](https://harvard.zoom.us/rec/share/z5BaD7rt0mZJH4X16hDmeZ4NMri6aaa8hnIeq_RfyEuZ0NN-tIf5KgaVJ9dj5Ee8?startTime=1592976501000)
+  * [firebaseConnect](https://harvard.zoom.us/rec/share/7MwvDIju2EpJTLPuywLxV78uLMfBX6a8h3dNqfIMzUfKYPlyJgHUk_QlOO2p4RJj?startTime=1592981305000)
+* [CardViewer component](https://harvard.zoom.us/rec/share/6sZcdo3-0mdLaJXR4liGU_Y8AKv-T6a81SJNrvUIy6HqD29Robu4_vlO4up5b7c?startTime=1593036875000)
+* [CardEditor component](https://harvard.zoom.us/rec/share/45NyEK3Tx39JRonMx2-HY_YqRoj9T6a81SgY-vNYzhzTeNofc4DVKZfFRwP2IYth?startTime=1593040362000)
+* [Homepage](https://harvard.zoom.us/rec/share/1ehHJq7fz3lIBbOVtmrkS6QYJ5vsaaa8hiEd_aBfzh5Wx00UL-PvbHXjckXsLOzS?startTime=1593044954000)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/15ZMKr4Cvuy8w7yDKhyQiv6FsaqImVyDJprVHHWif6hc/edit#slide=id.g85456df69b_0_457)
 
@@ -41,7 +35,7 @@ Now that we have Firebase Realtime Database and a Redux store, our components ne
 
 ### withRouter(Component)
 
-Link to Video on `withRouter`: [Video]()
+Link to Video on `withRouter`: [Video](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2b178b6634ef232e9d7db738818497d859806924)
 
@@ -58,7 +52,7 @@ Documentation on `withRouter`: https://reacttraining.com/react-router/core/api/w
 
 ### connect(mapStateToProps)(Component)
 
-Link to Video on `connect`: [Video]()
+Link to Video on `connect`: [Video](https://harvard.zoom.us/rec/share/z5BaD7rt0mZJH4X16hDmeZ4NMri6aaa8hnIeq_RfyEuZ0NN-tIf5KgaVJ9dj5Ee8?startTime=1592976501000)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57bea763ce273738d6c4ed98bcfd24647bf63ebe)
 
@@ -79,7 +73,7 @@ Documentation on `connect`: https://react-redux.js.org/api/connect
 
 ### firebaseConnect([])(Component)
 
-Link to Video on `firebaseConnect`: [Video]()
+Link to Video on `firebaseConnect`: [Video](https://harvard.zoom.us/rec/share/7MwvDIju2EpJTLPuywLxV78uLMfBX6a8h3dNqfIMzUfKYPlyJgHUk_QlOO2p4RJj?startTime=1592981305000)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/95fd91d39916095df0e7f72b72ac5d14d3705519)
 
@@ -102,7 +96,7 @@ The order in which we compose higher-order components is important also, so make
 
 ## CardViewer component
 
-Link to Video on CardViewer component: [Video]()
+Link to Video on CardViewer component: [Video](https://harvard.zoom.us/rec/share/6sZcdo3-0mdLaJXR4liGU_Y8AKv-T6a81SJNrvUIy6HqD29Robu4_vlO4up5b7c?startTime=1593036875000)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/3e4e5897f587b5d07c323e12decf0f9c33c61fe6)
 
@@ -142,7 +136,7 @@ Now, back to `deck && deck.name`. If `deck` is `undefined`, since `undefined` is
 
 ## CardEditor component
 
-Link to Video on CardEditor component: [Video]()
+Link to Video on CardEditor component: [Video](https://harvard.zoom.us/rec/share/45NyEK3Tx39JRonMx2-HY_YqRoj9T6a81SgY-vNYzhzTeNofc4DVKZfFRwP2IYth?startTime=1593040362000)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/5b9e829954a73c994e19577b99d37c89e0e9049a)
 
@@ -162,7 +156,7 @@ A callback function is a function that gets executed right after another functio
 
 ## Homepage component
 
-Link to Video on Homepage component: [Video]()
+Link to Video on Homepage component: [Video](https://harvard.zoom.us/rec/share/1ehHJq7fz3lIBbOVtmrkS6QYJ5vsaaa8hiEd_aBfzh5Wx00UL-PvbHXjckXsLOzS?startTime=1593044954000)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6254c58d6dfeea7ef55c02a0e49e6d78a38c1657)
 
@@ -195,8 +189,10 @@ So, in our example above, the `updates` object's keys are the Firebase database 
 
 ### Additional (totally optional) Tasks
 
+**Will be posted soon**
+
 ## Once you're done
 
-Fill out this [form]() when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/fpVZacNxbqyWzZXH7) when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
 
-Form link: 
+Form link: https://forms.gle/fpVZacNxbqyWzZXH7
