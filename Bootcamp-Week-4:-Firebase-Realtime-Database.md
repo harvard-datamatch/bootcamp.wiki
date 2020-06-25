@@ -177,19 +177,23 @@ So, in our example above, the `updates` object's keys are the Firebase database 
 
 ## WEEK 4 TASK
 
-1. Implement the Homepage component. We've already created the data that the Homepage component needs, which is under the `/homepage` path in the Firebase Realtime Database. Now, all you have to do is retrieve that data and display each of the flashcard deck names as a Link component that takes the user to the corresponding flashcard deck in the Card Viewer. So, if a deck had name "Geometric shapes" and unique ID/key `deck1`, then the Link component should have text "Geometric shapes" and when the user clicks on the Link it should take them to the URL path `/viewer/deck1`.
+Implement the Homepage component. We've already created the data that the Homepage component needs, which is under the `/homepage` path in the Firebase Realtime Database. Now, all you have to do is retrieve that data and display each of the flashcard deck names as a Link component that takes the user to the corresponding flashcard deck in the Card Viewer. So, if a deck had name "Geometric shapes" and unique ID/key `deck1`, then the Link component should have text "Geometric shapes" and when the user clicks on the Link it should take them to the URL path `/viewer/deck1`.
 
     * Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
 
     * Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
 
-2. Add a description to the flashcard decks! You should add a description box to the CardEditor that allows one to describe their flashcard deck. On submission, you should save that description under a `description` attribute in the Firebase Realtime Database. Then, in the CardViewer component, underneath the name, display the description and on the Homepage, also display the description along with the deck name.
+### Additional (totally optional) Tasks
+
+**Still being updated...**
+
+1. (Easy) Add a description to the flashcard decks! You should add a description box to the CardEditor that allows one to describe their flashcard deck. On submission, you should save that description under a `description` attribute in the Firebase Realtime Database. Then, in the CardViewer component, underneath the name, display the description and on the Homepage, also display the description along with the deck name.
 
     * Hint: Make sure you save the description for both the `/flashcards` and `/homepage` database paths.
 
-### Additional (totally optional) Tasks
+2. (Medium-Hard) Allow people to star cards. (Currently, there's no way to distinguish between your users, so everyone will be sharing the same starred cards, but don't worry about that.) The functionality is this: for every card in a flashcard deck in the CardViewer, there should be a star symbol so that when you click the star symbol, it'll save to Firebase Realtime Database that that specific card in that deck is starred. The star symbol should indicate that that card has been starred (by filling it in with a color visually or what not). Clicking the star symbol again will un-star the card (making sure to save this in the Firebase Realtime Database also).
 
-**Will be posted soon**
+Then, you can hit a "Starred cards only" mode for that specific flashcards deck in the Card Viewer, and it will only show the starred cards in that deck and allow you to browse through those starred cards. (Make sure there's a way to revert back to a non-starred cards mode also.)
 
 ## Once you're done
 
