@@ -193,7 +193,7 @@ Implement the Homepage component. We've already created the data that the Homepa
 
 2. (Medium-Hard) Allow people to star cards. (Currently, there's no way to distinguish between your users, so everyone will be sharing the same starred cards, but don't worry about that.) The functionality is this: for every card in a flashcard deck in the CardViewer, there should be a star symbol so that when you click the star symbol, it'll save to Firebase Realtime Database that that specific card in that deck is starred. The star symbol should indicate that that card has been starred (by filling it in with a color visually or what not). Clicking the star symbol again will un-star the card (making sure to save this in the Firebase Realtime Database also).
 
-Then, you can hit a "Starred cards only" mode for that specific flashcards deck in the Card Viewer, and it will only show the starred cards in that deck and allow you to browse through those starred cards. (Make sure there's a way to revert back to a non-starred cards mode also.)
+    Then, you can hit a "Starred cards only" mode for that specific flashcards deck in the Card Viewer, and it will only show the starred cards in that deck and allow you to browse through those starred cards. (Make sure there's a way to revert back to a non-starred cards mode also.)
 
 ## Once you're done
 
