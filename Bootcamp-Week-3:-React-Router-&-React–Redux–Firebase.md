@@ -16,7 +16,6 @@ Below is a "transcript" of the major steps of the coding, so you can easily come
 
 ## Week 2 Solution
 
-After each week's material, I will try to post a video explaining the solutions to the required tasks. For right now, here's the solution code:
 * [Video link](https://harvard.zoom.us/rec/share/x8F_aIjw-HpIGYHMtlzwfu0aPoPBeaa8gHRPr6AKyh734Wf3uQ2ACxo95kLCwDtI?startTime=1592543405000) for explanation of required parts
 * Changes I made [code diff](https://github.com/harvard-datamatch/bootcamp/commit/a6a65a3d2c997b79b2a427e1a84b83dad3580518)
 * If you want to browse [CardViewer.js](https://github.com/harvard-datamatch/bootcamp/blob/week2-solution/src/CardViewer.js) and [all files](https://github.com/harvard-datamatch/bootcamp/tree/week2-solution/)
