@@ -29,6 +29,10 @@ I will post the solution videos later, but here's the source code:
 * [Homepage code](https://github.com/harvard-datamatch/bootcamp/commit/fd107bb4b2ef521b1f91285199dece40b94d8724)
 * If you want to browse all of week 3 files: [link](https://github.com/harvard-datamatch/bootcamp/tree/week3-solution)
 
+## Intro to Firebase Realtime Database
+
+If you didn't catch this section in week 3, please go back and do it! No need to submit the form, but make sure you understand how the Firebase Realtime Database works. Link: https://github.com/harvard-datamatch/bootcamp/wiki/Bootcamp-Week-3:-React-Router-&-React%E2%80%93Redux%E2%80%93Firebase#intro-to-firebase-realtime-database
+
 ## Higher-order Components
 
 Now that we have Firebase Realtime Database and a Redux store, our components need ways to interact with these things. This is where **higher-order components** come into play. Higher-order components are functions that take as input React components and return enhanced, more powerful React components (by passing in more props). There are three higher-order components that we will use: `withRouter`, `connect`, and `firebaseConnect`.
@@ -36,6 +40,8 @@ Now that we have Firebase Realtime Database and a Redux store, our components ne
 ### withRouter(Component)
 
 Link to Video on `withRouter`: [Video]()
+
+Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2b178b6634ef232e9d7db738818497d859806924)
 
 `withRouter` gives a component access to the following aspects of the React Router through props:
 * `history` allows the component to mutate browser history
@@ -51,6 +57,8 @@ Documentation on `withRouter`: https://reacttraining.com/react-router/core/api/w
 ### connect(mapStateToProps)(Component)
 
 Link to Video on `connect`: [Video]()
+
+Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57bea763ce273738d6c4ed98bcfd24647bf63ebe)
 
 `connect` connects a React component with the Redux store allowing the React component to retrieve data from the Redux store. (The React component can also mutate the Redux store through the `dispatch` prop, but we will not be covering this.) The main part of the `connect` higher-order component is the `mapStateToProps` function that is the first parameter into `connect`.
 
@@ -71,13 +79,74 @@ Documentation on `connect`: https://react-redux.js.org/api/connect
 
 Link to Video on `firebaseConnect`: [Video]()
 
+Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/95fd91d39916095df0e7f72b72ac5d14d3705519)
+
 `firebaseConnect` requests data from Firebase Realtime Database to be stored in the Redux global store and provides the enhanced component with Firebase props (like `login`, `logout`, `createUser`, `update`, etc). You'll see `firebaseConnect` used in conjunction with `connect` a lot because once we have data from Firebase Realtime Database in the Redux global store, we would usually like the React component to get the data from the Redux global store.
 
 The first parameter to `firebaseConnect` is an array, which are all the database paths at which you want to retrieve data from in Firebase Realtime Database. Remember that the time it takes to retrieve data is unknown, so data will often be undefined to start with in Redux, until the data is loaded into Firebase. Moreover, in the render function, make sure to use the `isLoaded` function to have the React component wait for the data to be loaded into Redux.
 
 Small exercise: Instead of retrieving all of `/flashcards`, try solely retrieving one of your deck's name only. (Hint: you'll have to use a deeper query, like `/flashcards/something/something`, where you fill in the something.) Then, display that name once again in your Test component using the `connect` higher-order component to pass the name as a prop into the React component.
 
-Resources
+**Resources**
 * Another explanation of `firebaseConnect`: https://react-redux-firebase.com/docs/queries.html#firebaseConnect
 * `firebaseConnect` documentation: https://react-redux-firebase.com/docs/api/firebaseConnect.html
 * Documentation on `isLoaded`: https://react-redux-firebase.com/docs/api/helpers.html#isloaded
+
+### compose
+
+I gave the mathematical way of thinking about `compose` in the video. Essentially it takes expressions of the form `f(g(x))` to be `compose(f, g)(x)`. If you want to read the documentation, you can find it [here](https://redux.js.org/api/compose). But, it's not very good unfortunately. This StackOverflow answer might be better: https://stackoverflow.com/questions/41357897/understanding-compose-functions-in-redux, but it's quite similar to what I'm trying to show mathematically.
+
+The order in which we compose higher-order components is important also, so make sure to reason them out logically. If a certain higher-order component, like `compose`, requires the data from another higher-order component like `firebaseConnect`, then `firebaseConnect` should wrap around `compose` and so `firebaseConnect` should come first in the function composition before `compose`.
+
+## CardViewer component
+
+Link to Video on CardViewer component: [Video]()
+
+The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/3e4e5897f587b5d07c323e12decf0f9c33c61fe6)
+
+For the CardViewer component, we need to retrieve the flashcards data from Firebase based on the Route/URL parameter, which is the flashcards deck ID or unique key in the Firebase Realtime Database. Here are the new things shown in this section:
+
+### firebaseConnect
+
+We can specify where in Redux we want to store our Firebase Realtime Database data in `firebaseConnect`. The way we do this is as follows:
+
+```js
+firebaseConnect([
+  { path: '/flashcards/deck1', storeAs: 'deck1' }
+])
+```
+
+By default, Redux will store our Firebase Realtime Database data in the same structure as the database path we fetched. So, if the database path was `/flashcards/deck1`, the data would be stored under `state.firebase.data.flashcards.deck1`. However, with the `storeAs` attribute in the object, it tells `firebaseConnect` to store our Redux in a certain place, for example `storeAs: 'deck'` makes the data stored under `state.firebase.data.deck` (notice that `flashcards` is not in this path anymore). This helps with making the data object more shallow and doesn't require us to go deep into the object.
+
+`firebaseConnect` also has access to props by changing the first parameter from an array to a function:
+
+```js
+firebaseConnect(props => {
+  // here we can use props! like props.match.params.id or whatever
+  return ['/some/path'];
+})
+```
+
+### && operator
+
+Javascript is an interesting language and allows us to write expressions like `deck && deck.name`. If we understand what this means, it can be very powerful! If you go back to what the AND operator means, essentially both inputs to the AND operator must be true for the AND expression to be true. For example, if we have `false && true`, we know immediately at the `false` that this AND expression **cannot** be `true`. And so, we can just return `false` immediately without even evaluating or caring about the second input. This is called `short-circuiting`. You can read more about that here: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND
+
+Now, back to `deck && deck.name`. If `deck` is `undefined`, since `undefined` is a false value in Javascript, then `deck && deck.name = undefined`, since we know that `deck` is false value, so we don't even have to evaluate `deck.name`. Similarly, if `deck` is `null`, then `deck && deck.name = null`. Only when `deck` is an object, which is a true value in Javascript, then Javascript must evaluate the second input, which is `deck.name`, and that second input is returned. If you had `true && blah`, `blah` is the only thing that matters to the AND operator because it already knows the first input is true, so everything lies on the value of `blah`.
+
+### Resources
+* Difference between `undefined` and `null` in Javascript: https://codeburst.io/javascript-null-vs-undefined-20f955215a2
+* Template strings in Javascript: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+
+## CardEditor component
+
+Link to Video on CardEditor component: [Video]()
+
+## Homepage component
+
+Link to Video on Homepage component: [Video]()
+
+## Once you're done
+
+Fill out this [form]() when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+
+Form link: 
