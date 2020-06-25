@@ -164,6 +164,37 @@ A callback function is a function that gets executed right after another functio
 
 Link to Video on Homepage component: [Video]()
 
+The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6254c58d6dfeea7ef55c02a0e49e6d78a38c1657)
+
+Last but not least, the Homepage component. We talk about the concept of duplicating data in Firebase Realtime Database. We do this whenever the data we are retrieving includes an excess amount of unnecessary/unused data by the component. In our case, the Homepage component only needed the names of the flashcard decks and so retrieving all of `/flashcards`, which includes the individual cards data, was way too excessive as we'd be throwing away 99% of the data. Larger pieces of data also take longer to transfer over the internet network and Firebase actually charges you by how much your React application is reading/retrieving and writing/saving data in Firebase Realtime Database. So, in this case, we are reading a lot of unnecessary data, when we can just duplicate the data (writing very little) and save money and time.
+
+### Simultaneous updates to Firebase Realtime Database
+
+The issue with duplicating data is making sure that data is written simultaneously in two database paths/places. But luckily, Firebase Realtime Database allows us to do that with the `this.props.firebase.update` function. Instead of passing in a single database path and a single piece of data to update, we pass an object of updates, like the following:
+
+```js
+const updates = {};
+updates['/first/path'] = { some: 'data' };
+updates['/second/path'] = { some: 'other data' };
+this.props.firebase.update('/', updates);
+```
+
+So, in our example above, the `updates` object's keys are the Firebase database paths that we want to update and the `updates` object's values is the new data that we want to update the database with. Finally, the last difference is the `this.props.firebase.update` call, which is called on the **root** path, which is just `'/'`, and we pass in the `updates` object.
+
+### WEEK 4 TASK
+
+1. Implement the Homepage component. We've already created the data that the Homepage component needs, which is under the `/homepage` path in the Firebase Realtime Database. Now, all you have to do is retrieve that data and display each of the flashcard deck names as a Link component that takes the user to the corresponding flashcard deck in the Card Viewer. So, if a deck had name "Geometric shapes" and unique ID/key `deck1`, then the Link component should have text "Geometric shapes" and when the user clicks on the Link it should take them to the URL path `/viewer/deck1`.
+
+* Hint 1: You might want to take a look at `Object.keys()`, since the data from the `/homepage` path is an object, not an array, so you can't easily `map` over an object, but you can easily `map` over the array of keys of an object.
+
+* Hint 2: With hint 1, look at the CardEditor and see if you can see the similarities between rendering a bunch of links with rendering a bunch of card rows!
+
+2. Add a description to the flashcard decks! You should add a description box to the CardEditor that allows one to describe their flashcard deck. On submission, you should save that description under a `description` attribute in the Firebase Realtime Database. Then, in the CardViewer component, underneath the name, display the description and on the Homepage, also display the description along with the deck name.
+
+* Hint: Make sure you save the description for both the `/flashcards` and `/homepage` database paths.
+
+### Additional (totally optional) Tasks
+
 ## Once you're done
 
 Fill out this [form]() when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
