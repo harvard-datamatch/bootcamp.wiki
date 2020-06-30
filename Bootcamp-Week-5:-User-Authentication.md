@@ -67,6 +67,8 @@ Finally, we've implemented the logout and login functionalities bringing our use
 We want to give ownership to every flashcards deck and allow flashcards to be public or private. 
 
 1. On CardEditor, allow the user to specify if they are creating a private or public deck. This is the `visibility` attribute on a flashcard deck. It can be a string, boolean, whatever you want to represent private/public. You will want to save this attribute in both `/flashcards` and `/homepage`.
+    * To create a checkbox, use the `type` prop for an input: https://www.w3schools.com/tags/att_input_type_checkbox.asp
+    * You'll have to create a new `handleCheckboxChange` function, and you'll be able to access `event.target.checked`, which is a boolean that tells you if the checkbox is checked or not.
 
 1. Similarly, when saving a flashcards deck, make sure to save the owner of the deck (the uid of the user) to both `/flashcards` and `/homepage`. This is the `owner` attribute on the a flashcard deck.
 
