@@ -101,6 +101,8 @@ The code changes I made for this section: [Github link](https://github.com/harva
 
 For the CardViewer component, we need to retrieve the flashcards data from Firebase based on the Route/URL parameter, which is the flashcards deck ID or unique key in the Firebase Realtime Database.
 
+***
+
 **Note: if you keep cards state in CardViewer, you should read the following!**
 
 Unfortunately, state doesn’t get updated simultaneously when the props change, so we have to write these 4 lines:
@@ -121,7 +123,9 @@ This allows us to check if the props actually changed, and if the cards prop cha
 
 You can check out my code here, where I have the `randomize` function that needs the cards state: https://github.com/harvard-datamatch/bootcamp/blob/week4-state/src/CardViewer.js
 
-Here are the new things shown in this section:
+***
+
+Back to the other CardViewer changes. Here are the new things shown in this section:
 
 ### firebaseConnect
 
