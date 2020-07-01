@@ -19,8 +19,8 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/15
 
 ## Week 3 Solution
 
-* This is what my Firebase Realtime Database looked like: [JSON](https://pastebin.com/RqaAQ8Td)
 * [Video](https://harvard.zoom.us/rec/share/zsl6LZ6r92NJYqfC02DPRrItEIH-T6a8gSdPr6EJzUzNTdE3t8hFu7xEW2U4UrTC?startTime=1593294130000) explaining how to actually manually add data to Firebase Realtime Database (and goes over `Homepage` component)
+* This is what my Firebase Realtime Database looked like: [JSON](https://pastebin.com/RqaAQ8Td)
 * [Homepage code](https://github.com/harvard-datamatch/bootcamp/commit/fd107bb4b2ef521b1f91285199dece40b94d8724)
 * If you want to browse all of week 3 files: [link](https://github.com/harvard-datamatch/bootcamp/tree/week3-solution)
 
