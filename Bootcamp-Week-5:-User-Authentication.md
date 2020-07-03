@@ -80,7 +80,7 @@ We want to give ownership to every flashcards deck and allow flashcards to be pu
 
 ## Additional Tasks
 
-**Will be added later**
+**Running a little late on this... Will be added later. Reach out to me if interested, I have some ideas, but haven't fully solidified them**
 
 Authentication related tasks:
 
