@@ -80,10 +80,6 @@ We want to give ownership to every flashcards deck and allow flashcards to be pu
 
 ## Additional Tasks
 
-**Running a little late on this... Will be added later. Reach out to me if interested, I have some ideas, but haven't fully solidified them**
-
-Authentication related tasks:
-
 1. (Medium) Create a profile page, which should only be accessible if the user is logged in. The profile page should show the user's personal information and allow them to update their `username` only. (Updating email is finicky and much more complex than expected.) Instead of the `update` function, you should use the `updateProfile` function.
 
 1. (Hard) Email confirmation. Only let email-confirmed users create new flashcard decks. This requires you to understand React Router relatively well and how to parse a query string in the URL (and do some research and understanding of email confirmation on your own). To start off, you should go to the **Templates** page in the **Authentication** section of Firebase and look at the email address verification template. You should customize the Action URL to test locally to be `localhost:3000/auth`. Then, you'll see in the email address verification template that the link for users to verify their email is in the form: `localhost:3000/auth?mode=<action>&oobCode=<code>`.
