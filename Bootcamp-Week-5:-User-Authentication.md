@@ -76,6 +76,17 @@ We want to give ownership to every flashcards deck and allow flashcards to be pu
 
 1. Finally, in the CardViewer component, add the username of the user who owned/created the deck, something like "Created by <username>".  You'll have to use the populate recipe from React-Redux-Firebase to get this to work since the `owner` attribute on the flashcard deck is only the uid. So, you'll need to populate the `owner` attribute with that user's profile.
     * The documentation can be found here: http://react-redux-firebase.com/docs/recipes/populate.html
+    * Note that the documentation uses object deconstruction in the `mapStateToProps` function passed into `connect`. So, the following are the same.
+        ```js
+        ({ firebase }) => ({
+          todos: populate(firebase, 'todos', populates),
+        })
+
+        state => ({
+          todos: populate(state.firebase, 'todos', populates),
+        })
+        ```
+
     * Definitely reach out to me over email/Slack if `populate` is still confusing to you!
 
 ## Additional Tasks
