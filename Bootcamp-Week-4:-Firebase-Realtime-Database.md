@@ -91,7 +91,7 @@ Small exercise: Instead of retrieving all of `/flashcards`, try solely retrievin
 
 I gave the mathematical way of thinking about `compose` in the video. Essentially it takes expressions of the form `f(g(x))` to be `compose(f, g)(x)`. If you want to read the documentation, you can find it [here](https://redux.js.org/api/compose). But, it's not very good unfortunately. This StackOverflow answer might be better: https://stackoverflow.com/questions/41357897/understanding-compose-functions-in-redux, but it's quite similar to what I'm trying to show mathematically.
 
-The order in which we compose higher-order components is important also, so make sure to reason them out logically. If a certain higher-order component, like `compose`, requires the data from another higher-order component like `firebaseConnect`, then `firebaseConnect` should wrap around `compose` and so `firebaseConnect` should come first in the function composition before `compose`.
+The order in which we compose higher-order components is important also, so make sure to reason them out logically. If a certain higher-order component, like `connect`, requires the data from another higher-order component like `firebaseConnect`, then `firebaseConnect` should wrap around `connect` and so `firebaseConnect` should come first in the function composition before `connect`, so something like `compose(firebaseConnect, connect)`. 
 
 ## CardViewer component
 
