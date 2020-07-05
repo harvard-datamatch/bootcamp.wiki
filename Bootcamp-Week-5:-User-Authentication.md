@@ -72,6 +72,8 @@ We want to give ownership to every flashcards deck and allow flashcards to be pu
 
 1. Similarly, when saving a flashcards deck, make sure to save the owner of the deck (the uid of the user) to both `/flashcards` and `/homepage`. This is the `owner` attribute on the a flashcard deck.
 
+1. You'll have to manually add the `visibility` and `owner` attribute to your existing flashcard decks.
+
 1. Then using this new information, on the Homepage, you should only render the flashcards deck that are either public or that user’s private decks. So, if `visibility` is public on the deck or if it's private, make sure the `owner` attribute is the current user's uid (unique user id).
 
 1. Finally, in the CardViewer component, add the username of the user who owned/created the deck, something like "Created by <username>".  You'll have to use the populate recipe from React-Redux-Firebase to get this to work since the `owner` attribute on the flashcard deck is only the uid. So, you'll need to populate the `owner` attribute with that user's profile.
