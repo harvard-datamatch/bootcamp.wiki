@@ -22,7 +22,24 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 Link to [Video]()
 
-Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to.
+Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to. Rules are written in JSON format, the same as your database structure:
+
+```json
+{
+  "rules": {
+    "flashcards": {
+      ".read": true,
+      ".write": false,
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth.uid == $uid",
+        ".write": "auth.uid == $uid",
+      }
+    },
+  }
+}
+```
 
 ### TASK #1
 
