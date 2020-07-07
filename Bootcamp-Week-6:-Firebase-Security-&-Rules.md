@@ -24,13 +24,13 @@ Link to [Video]()
 
 Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to.
 
-## Intro to Firebase Cloud Functions + Set-up
-
-Link to [Video]()
-
 ### TASK #1
 
 ### Additional (optional) Tasks
+
+## Intro to Firebase Cloud Functions + Set-up
+
+Link to [Video]()
 
 ### Resources
 
@@ -41,7 +41,7 @@ Link to [Video]()
 
 Link to [Video]()
 
-
+### Additional (optional) Tasks
 
 ## Once you're done
 
