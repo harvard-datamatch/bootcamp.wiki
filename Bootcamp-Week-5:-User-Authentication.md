@@ -7,9 +7,7 @@ This week, we will be covering user authentication. This is all about user creat
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
 * [Part 1](https://harvard.zoom.us/rec/share/7uxtJomoyk5IEoXXz3qCf7QLT97CT6a80XMf8vcKzxwGYvdoCLEkSAbGxSasrpSH?startTime=1593451900000): What is User Authentication? Getting user registration to work.
-
 * [Part 2](https://harvard.zoom.us/rec/share/6fJRaKzfzUFLYZHr1mf-VpMhMba-T6a8h3BM-KcLzBmXIaVDhp20TcOPnr49TQgX?startTime=1593477004000): Walkthrough of User Authentication in the browser and making sure our React application waits for authentication data to load before it renders.
-
 * [Part 3](https://harvard.zoom.us/rec/share/yuJOMIjM2lxIYtbmsV7yB_diG7XLT6a80XNK_vMPy0zw9yd_48aIOjwDnX244d9L?startTime=1593489778000): Implement logout, Login page, and adding usernames to the user registration flow.
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/11wUujPXJLj-MoKtECN-6bQzmOJfN5Rpq4L-c3cwO9dQ/edit#slide=id.p)
