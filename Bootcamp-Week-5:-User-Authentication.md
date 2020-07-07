@@ -16,7 +16,9 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/11
 
 ## Week 4 Solution
 
-**These will be posted after the soft deadline for week 4's material**
+* **Video will be posted later**
+* This is the [code diff](https://github.com/harvard-datamatch/bootcamp/commit/58bbfefde79dfe9f44dbdf85b22c13a8dbc87525) that I made
+* You can access the rest of the files for that week's solution [here](https://github.com/harvard-datamatch/bootcamp/tree/week4-solution)
 
 ## User Authentication Intro + Register Page
 
