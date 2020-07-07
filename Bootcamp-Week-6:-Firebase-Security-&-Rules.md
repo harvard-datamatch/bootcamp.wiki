@@ -20,9 +20,28 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 ## Firebase Security Rules
 
+Link to [Video]()
+
+Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to.
+
 ## Intro to Firebase Cloud Functions + Set-up
 
+Link to [Video]()
+
+### TASK #1
+
+### Additional (optional) Tasks
+
+### Resources
+
+* More in depth introduction to Firebase Security rules: https://firebase.google.com/docs/database/security/securing-data
+* Full Security Rules Reference: https://firebase.google.com/docs/reference/security/database
+
 ## Firebase Cloud Functions
+
+Link to [Video]()
+
+
 
 ## Once you're done
 
