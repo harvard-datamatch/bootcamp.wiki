@@ -7,9 +7,7 @@ This week we’ll be covering security: how to protect your application’s data
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
 * [Firebase Security Rules](): How to protect your Firebase Realtime Database with Security Rules
-
 * [Intro to Firebase Cloud Functions](): Covers cloud functions in the context of security conceptually and how to set them up in our application.
-
 * [Firebase Cloud Functions](): Write our first cloud function to get homepage data and call it from our React application
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/17OQNkSMR7uQ0NJYxDFqmcATUxQb4ket3CGCKGSsrSPQ/edit?usp=sharing)
