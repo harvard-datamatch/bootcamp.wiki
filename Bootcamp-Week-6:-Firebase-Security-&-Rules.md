@@ -112,7 +112,11 @@ The name of our cloud function is the exported name, in this case `helloWorld`. 
 }
 ```
 
-**Local functions emulator/Deploying cloud functions**:
+**Calling a Cloud Function in React**: Make sure that you `import 'firebase/functions'` in your index.js file. Then you'll have access to your cloud function by name, `helloWorld` in this case, `const helloWorld = this.props.firebase.functions().httpsCallable('helloWorld')` (assuming you're already using the `firebaseConnect` HOC to give your component access to Firebase props). Then you can use `helloWorld` like any other function and pass data into it as an object (which the cloud function will have access to with its `data` parameter). Note that since your React application and Firebase Cloud Functions are on different servers on the internet, it takes time to fulfill the request, so you must `await` for your cloud function calls, like `await helloWorld();`.
+
+**Local functions emulator/Deploying cloud functions**: Since cloud functions are run on their own isolated server, to test them locally, we must run them locally on our computer. To do this, make sure you're in the `functions` folder of your bootcamp project and run `npm run serve`. This will boot up the cloud functions emulator, which mimics what would happen in the Firebase cloud except locally on your computer. To tell your React application that you are using a local emulator, you'll have to add `firebase.functions().useFunctionsEmulator('http://localhost:5001');` (or wherever the cloud function emulator host/port is).
+
+To deploy a cloud function to the Firebase cloud, since other people will not be able to use the cloud function unless it is deployed to the cloud, in your functions folder run `npm run deploy` (**not** firebase deploy). This will deploy your Firebase cloud functions **only** (not your hosted website). Once you have deployed your Firebase Cloud Function, you can then comment out the `useFunctionsEmulator` line to use the deployed instance of the cloud function (instead of your locally emulated cloud function). You must comment this line out before you deploy your React Application because your application will break since it cannot find `localhost:5001`.
 
 **Be careful with running `firebase deploy` now!** This will deploy both your cloud functions **AND** your hosted website. If you only want to deploy your hosted website, run `firebase deploy --only hosting`!
 
@@ -122,6 +126,13 @@ The name of our cloud function is the exported name, in this case `helloWorld`. 
 * Admin SDK, how to interact with Realtime Database directly: https://firebase.google.com/docs/reference/admin/node/admin.database.DataSnapshot
 
 ### Additional (optional) Tasks
+
+1. (Medium-Hard) Create a cloud function `createDeck` that creates a new deck. So instead of updating Firebase Realtime Database from our React application, it passes the whole deck object as the parameter into `createDeck`, and `createDeck` will add the new deck to the database, if it's a valid deck object. The main thing to check is if the `cards` attribute of the deck object is an array of cards.
+    * How to check if an array is actually an array: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray
+    * After implementing the `createDeck` cloud function, set the security rules for writing to the flashcards path to `false`, since people should only be creating decks using this new `createDeck` cloud function (unless you have edit capabilities implemented).
+
+1. (Medium-Hard) Create a cloud function `getUsername` that takes as input the uid of a user and returns the username of that user. Instead of using `populate` in the CardViewer component, use this `getUsername` to get the flashcard deck owner's username.
+    * You'll have to use `componentDidUpdate` to check if the `owner` attribute of the flashcard deck changed, and once it does, then you'll invoke the `getUsername` on the `owner` attribute to retrieve the correct username.
 
 ## Once you're done
 
