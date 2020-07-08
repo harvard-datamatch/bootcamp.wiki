@@ -41,18 +41,40 @@ Firebase Security rules stand between clients (like our application or someone m
 }
 ```
 
-### TASK #1
+Important things mentioned in the video:
 
-### Additional (optional) Tasks
+**Rule Cascading**: if you allow/disallow read/write permissions at a certain path, then it allows/disallows reads at that certain path and **ALL** children paths. This means that you should try to allow/disallow permissions at the most finest-grain (deepest) path.
 
-## Intro to Firebase Cloud Functions + Set-up
+**User-based assertions**: the keyword is `auth` and you'll probably be using `auth.uid` only. This gives the authentication data of the current user.
 
-Link to [Video]()
+**Wildcard matching**: in the example shown above, the dollar sign `$uid` denotes a wildcard. The specific wildcard above matches all database paths of the form `/users/$uid`, so `$uid = "asdf1234"` if the database path is `/users/asdf1234`. We can use the wildcard value in our assertions, like `"auth.uid == $uid"`, so this assertion/condition relies on the value of the wildcard `$uid` (the specific database path the user is trying to access). The rule above allows read/write permissions to `/users/$uid` if the current user has the same user ID as `$uid`.
+
+**Content-based assertions**: the keywords are `data` (existing data already in the database) and `newData` (only applies to writes, but is the data that is about to be written).
 
 ### Resources
 
 * More in depth introduction to Firebase Security rules: https://firebase.google.com/docs/database/security/securing-data
 * Full Security Rules Reference: https://firebase.google.com/docs/reference/security/database
+
+### TASK #1
+
+Here are some security rules to implement yourself:
+
+1. `/flashcards/$deckId` write permission: Users can only write to a flashcards deck if either the existing data has an `owner` attribute with value equal to the current user's uid OR there was no existing data and the new data being written has the `owner` attribute value equal to the current user's uid.
+    * Thought exercise: why do we need to have 2 cases, where the data already exists or the data doesn't exist?
+
+1. `/homepage/$deckId` write permission: should be the same as the flashcards write permission above.
+
+1. `/users/$uid` write permission: users should only be able to write to their own profile.
+
+### Additional (optional) Tasks
+
+(Easy) Using a `".validate"` rule, make sure that new flashcard decks that are being added have the `cards`, `owner` and `visibility` attributes.
+    * (Medium) Make sure that the value of the `visibility` attribute is `true/false` or `private/public` or whatever the binary is there. Also make sure that the value of the `owner` attribute is an existing user.
+
+## Intro to Firebase Cloud Functions + Set-up
+
+Link to [Video]()
 
 ## Firebase Cloud Functions
 
