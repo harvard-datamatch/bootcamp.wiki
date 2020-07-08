@@ -124,6 +124,7 @@ To deploy a cloud function to the Firebase cloud, since other people will not be
 
 * More on callable cloud functions: https://firebase.google.com/docs/functions/callable#web
 * Admin SDK, how to interact with Realtime Database directly: https://firebase.google.com/docs/reference/admin/node/admin.database.DataSnapshot
+* Interested in React lifecycle methods? https://reactjs.org/docs/react-component.html#componentdidmount
 
 ### Additional (optional) Tasks
 
