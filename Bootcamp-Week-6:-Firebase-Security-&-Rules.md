@@ -88,11 +88,22 @@ In the context of security, Firebase Cloud Functions are functions that run Java
 
 You'll know if you successfully initialized cloud functions if you have a `functions` folder and inside the `functions` folder, you have a `index.js` file.
 
-I didn't touch upon this in the video, but if Cloud Functions are so isolated and protective of our data, why do we even use Security Rules in the first place? One of the cons of using cloud functions is their performance (in terms of speed)–you have to send a request to the cloud function, the cloud function has to talk with the Realtime Database, etc. there are a lot of network requests and so calling cloud functions tend to take longer than just asking for data in the Realtime Database. Cloud Functions also cost money, based on the number of function invocations, whereas Security Rules are free and most of the time can do the same job (at a much less performance cost).
+I didn't touch upon this in the video, but **if Cloud Functions are so isolated and protective of our data, why do we even use Security Rules in the first place?** One of the cons of using cloud functions is their performance (in terms of speed)–you have to send a request to the cloud function, the cloud function has to talk with the Realtime Database, etc. there are a lot of network requests and so calling cloud functions tend to take longer than just asking for data in the Realtime Database. Cloud Functions also cost money, based on the number of function invocations, whereas Security Rules are free and most of the time can do the same job (at a much less performance cost).
 
 ## Firebase Cloud Functions
 
 Link to [Video]()
+
+Important points from the video:
+
+**Creating a cloud function**:
+
+**Local functions emulator/Deploying cloud functions**:
+
+**Be careful with running `firebase deploy` now!** This will deploy both your cloud functions **AND** your hosted website. If you only want to deploy your hosted website, run `firebase deploy --only hosting`!
+
+### Resources
+
 
 ### Additional (optional) Tasks
 
