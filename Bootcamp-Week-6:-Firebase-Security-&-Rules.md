@@ -70,7 +70,7 @@ Here are some security rules to implement yourself:
 ### Additional (optional) Tasks
 
 (Easy) Using a `".validate"` rule, make sure that new flashcard decks that are being added have the `cards`, `owner` and `visibility` attributes.
-    * (Medium) Make sure that the value of the `visibility` attribute is `true/false` or `private/public` or whatever the binary is there. Also make sure that the value of the `owner` attribute is an existing user.
+* (Medium) Make sure that the value of the `visibility` attribute is `true/false` or `private/public` or whatever the binary is there. Also make sure that the value of the `owner` attribute is an existing user.
 
 ## Intro to Firebase Cloud Functions + Set-up
 
