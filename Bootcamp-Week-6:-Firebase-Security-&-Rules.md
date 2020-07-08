@@ -104,6 +104,8 @@ Important points from the video:
 
 ### Resources
 
+* More on callable cloud functions: https://firebase.google.com/docs/functions/callable#web
+* Admin SDK, how to interact with Realtime Database directly: https://firebase.google.com/docs/reference/admin/node/admin.database.DataSnapshot
 
 ### Additional (optional) Tasks
 
