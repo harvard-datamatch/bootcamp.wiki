@@ -88,7 +88,7 @@ We want to give ownership to every flashcards deck and allow flashcards to be pu
           todos: populate(state.firebase, 'todos', populates),
         })
         ```
-
+    * Hint I gave in email: The populates array is the same as the documentation. You only need to add `populates` to the object returned in the function passed into `firebaseConnect`. And you only need to call `populate(state.firebase, <the Redux path to deck you want to populate>, populates)` in mapStateToProps.
     * Definitely reach out to me over email/Slack if `populate` is still confusing to you!
 
 ## Additional Tasks
