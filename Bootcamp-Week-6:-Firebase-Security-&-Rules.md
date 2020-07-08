@@ -6,8 +6,8 @@ This week we’ll be covering security: how to protect your application’s data
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* [Firebase Security Rules](): How to protect your Firebase Realtime Database with Security Rules
-* [Intro to Firebase Cloud Functions](): Covers cloud functions in the context of security conceptually and how to set them up in our application.
+* [Firebase Security Rules](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000): How to protect your Firebase Realtime Database with Security Rules
+* [Intro to Firebase Cloud Functions](https://harvard.zoom.us/rec/share/7-4tKqPRqTxJGLfXx0fAQI4HTsPcaaa8hHUc-PEOmRzYF88XIUL_y2JNXdiha_Yh?startTime=1594099440000): Covers cloud functions in the context of security conceptually and how to set them up in our application.
 * [Firebase Cloud Functions](): Write our first cloud function to get homepage data and call it from our React application
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/17OQNkSMR7uQ0NJYxDFqmcATUxQb4ket3CGCKGSsrSPQ/edit?usp=sharing)
@@ -20,7 +20,7 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 ## Firebase Security Rules
 
-Link to [Video]()
+Link to [Video](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000)
 
 Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to. Rules are written in JSON format, the same as your database structure:
 
@@ -74,7 +74,7 @@ Here are some security rules to implement yourself:
 
 ## Intro to Firebase Cloud Functions + Set-up
 
-Link to [Video]()
+Link to [Video](https://harvard.zoom.us/rec/share/7-4tKqPRqTxJGLfXx0fAQI4HTsPcaaa8hHUc-PEOmRzYF88XIUL_y2JNXdiha_Yh?startTime=1594099440000)
 
 In the context of security, Firebase Cloud Functions are functions that run Javascript code in isolated servers and have full access to our Firebase Realtime Database. If security rules are too difficult to write (or impossible to), cloud functions provide the necessary data protection and security needed to keep sensitive data out of the reach of malicious hands and only present cleaned, sanitized data.
 
