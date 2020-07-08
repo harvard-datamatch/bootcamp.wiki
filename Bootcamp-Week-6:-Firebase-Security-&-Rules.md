@@ -8,7 +8,7 @@ Again, the videos are split up as follows (they are also linked in their respect
 
 * [Firebase Security Rules](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000): How to protect your Firebase Realtime Database with Security Rules
 * [Intro to Firebase Cloud Functions](https://harvard.zoom.us/rec/share/7-4tKqPRqTxJGLfXx0fAQI4HTsPcaaa8hHUc-PEOmRzYF88XIUL_y2JNXdiha_Yh?startTime=1594099440000): Covers cloud functions in the context of security conceptually and how to set them up in our application.
-* [Firebase Cloud Functions](): Write our first cloud function to get homepage data and call it from our React application
+* [Firebase Cloud Functions](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laaa8h3UbqKUFnk1vzMCrz--s2LuhyzT1K8GE?startTime=1594181528000): Write our first cloud function to get homepage data and call it from our React application
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/17OQNkSMR7uQ0NJYxDFqmcATUxQb4ket3CGCKGSsrSPQ/edit?usp=sharing)
 
@@ -21,6 +21,8 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 ## Firebase Security Rules
 
 Link to [Video](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000)
+
+The rules that I added this video: https://github.com/harvard-datamatch/bootcamp/commit/251d1fd3daf6c5848cc0d42039d1545be3e5197a
 
 Firebase Security rules stand between clients (like our application or someone malicious) and the database and make sure the clients are only reading and writing data that they have access to. Rules are written in JSON format, the same as your database structure:
 
@@ -92,7 +94,9 @@ I didn't touch upon this in the video, but **if Cloud Functions are so isolated 
 
 ## Firebase Cloud Functions
 
-Link to [Video]()
+Link to [Video](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laaa8h3UbqKUFnk1vzMCrz--s2LuhyzT1K8GE?startTime=1594181528000)
+
+The code diff for this video: https://github.com/harvard-datamatch/bootcamp/commit/57b04e56b0992d0480742d2f3bff9bb1bd2a6c54
 
 Important points mentioned in the video:
 
