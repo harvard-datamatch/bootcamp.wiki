@@ -76,6 +76,20 @@ Here are some security rules to implement yourself:
 
 Link to [Video]()
 
+In the context of security, Firebase Cloud Functions are functions that run Javascript code in isolated servers and have full access to our Firebase Realtime Database. If security rules are too difficult to write (or impossible to), cloud functions provide the necessary data protection and security needed to keep sensitive data out of the reach of malicious hands and only present cleaned, sanitized data.
+
+### Cloud Functions Set-up
+
+1. In your terminal, run `firebase init`.
+
+1. Choose `Functions` by using the arrows and space to select.
+
+1. Then, to answer the questions: choose `Javascript`, `No` to ESlint, and finally `Yes` to install dependencies with npm.
+
+You'll know if you successfully initialized cloud functions if you have a `functions` folder and inside the `functions` folder, you have a `index.js` file.
+
+I didn't touch upon this in the video, but if Cloud Functions are so isolated and protective of our data, why do we even use Security Rules in the first place? One of the cons of using cloud functions is their performance (in terms of speed)–you have to send a request to the cloud function, the cloud function has to talk with the Realtime Database, etc. there are a lot of network requests and so calling cloud functions tend to take longer than just asking for data in the Realtime Database. Cloud Functions also cost money, based on the number of function invocations, whereas Security Rules are free and most of the time can do the same job (at a much less performance cost).
+
 ## Firebase Cloud Functions
 
 Link to [Video]()
