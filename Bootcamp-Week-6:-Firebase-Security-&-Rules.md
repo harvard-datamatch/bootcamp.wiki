@@ -1,4 +1,4 @@
-# New material to come!
+**Soft deadline: July 15th**
 
 This week we’ll be covering security: how to protect your application’s data and to think thoroughly about who has access to your user's data. Security may not seem like the most interesting topic, but it’s super imperative to consider and understand.
 
