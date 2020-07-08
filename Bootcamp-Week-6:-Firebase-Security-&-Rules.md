@@ -106,7 +106,7 @@ exports.helloWorld = functions.https.onCall((data, context) => {
 
 The name of our cloud function is the exported name, in this case `helloWorld`. Whatever function we want the cloud function to run, we pass as a parameter into `functions.https.onCall`. The function that is passed into `functions.https.onCall` gets passed in 2 parameters: `data`, which is the data that gets passed into the cloud function (when it's invoked/called), and `context`, which has the authentication of the user who invoked the cloud function (you can access the authentication data via `context.auth` and the uid from `context.auth.uid`). Whatever is returned by the function that is passed into `functions.https.onCall` is returned to the React application wrapped in a data attribute, like the following.
 
-```json
+```js
 {
   data: { hello: 'world' }
 }
