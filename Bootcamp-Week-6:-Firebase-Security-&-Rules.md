@@ -14,7 +14,7 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 ## Week 5 Solution
 
-* **Video and solutions will be posted later**
+* **Video and solutions will be posted after week 5's soft deadline**
 * This is the [code diff]() that I made
 * You can access the rest of the files for that week's solution [here]()
 
@@ -94,9 +94,23 @@ I didn't touch upon this in the video, but **if Cloud Functions are so isolated 
 
 Link to [Video]()
 
-Important points from the video:
+Important points mentioned in the video:
 
-**Creating a cloud function**:
+**Creating a cloud function**: The following is a simple cloud function
+
+```js
+exports.helloWorld = functions.https.onCall((data, context) => {
+  return { hello: 'world' };
+});
+```
+
+The name of our cloud function is the exported name, in this case `helloWorld`. Whatever function we want the cloud function to run, we pass as a parameter into `functions.https.onCall`. The function that is passed into `functions.https.onCall` gets passed in 2 parameters: `data`, which is the data that gets passed into the cloud function (when it's invoked/called), and `context`, which has the authentication of the user who invoked the cloud function (you can access the authentication data via `context.auth` and the uid from `context.auth.uid`). Whatever is returned by the function that is passed into `functions.https.onCall` is returned to the React application wrapped in a data attribute, like the following.
+
+```json
+{
+  data: { hello: 'world' }
+}
+```
 
 **Local functions emulator/Deploying cloud functions**:
 
