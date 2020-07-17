@@ -98,6 +98,11 @@ Link to [Video](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laa
 
 The code diff for this video: https://github.com/harvard-datamatch/bootcamp/commit/57b04e56b0992d0480742d2f3bff9bb1bd2a6c54
 
+Here is the `export` environment variables command in other operating systems!
+* UNIX/Mac OSX: `export GOOGLE_APPLICATION_CREDENTIALS=/Users/joshuapan/Desktop/projects/bootcamp/functions/bootcamp-ce748-firebase-adminsdk-5oihh-a190589107.json`
+* Windows (non Powershell users): `setx GOOGLE_APPLICATION_CREDENTIALS "C:\Users\joshuapan\Desktop\projects\bootcamp\functions\bootcamp-ce748-firebase-adminsdk-5oihh-a190589107.json"`
+* Windows (Powershell users): `$env:GOOGLE_APPLICATION_CREDENTIALS="C:\Users\joshuapan\Desktop\projects\bootcamp\functions\bootcamp-ce748-firebase-adminsdk-5oihh-a190589107.json"`
+
 Important points mentioned in the video:
 
 **Creating a cloud function**: The following is a simple cloud function
