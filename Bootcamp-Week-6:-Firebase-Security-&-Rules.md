@@ -43,7 +43,7 @@ Firebase Security rules stand between clients (like our application or someone m
 }
 ```
 
-Important things mentioned in the video:
+### Important Points from Video
 
 **Rule Cascading**: if you allow/disallow read/write permissions at a certain path, then it allows/disallows reads at that certain path and **ALL** children paths. This means that you should try to allow/disallow permissions at the most finest-grain (deepest) path.
 
@@ -115,7 +115,7 @@ Here is the `export` environment variables command in other operating systems!
     $env:GOOGLE_APPLICATION_CREDENTIALS="C:\Users\joshuapan\Desktop\projects\bootcamp\functions\bootcamp-ce748-firebase-adminsdk-5oihh-a190589107.json"
     ```
 
-Important points mentioned in the video:
+### Important Points from Video
 
 **Creating a cloud function**: The following is a simple cloud function
 
