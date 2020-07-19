@@ -161,3 +161,10 @@ To deploy a cloud function to the Firebase cloud, since other people will not be
 Fill out this [form](https://forms.gle/aw7R1czPuzp2fQUp6) when you're done! Make sure to deploy your app with `firebase deploy --only hosting`, so I can take a look. It'll notify me to review your work and let me know you finished.
 
 Since this is the last week of material, I'd love your feedback on the whole bootcamp as a whole! **This [form](https://forms.gle/ytiHqzhxuS45gjnv8) also asks if you want to be added to the Datamatch Web team (and be considered for the Datamatch Web Lead role)** Please fill out that form here: https://forms.gle/ytiHqzhxuS45gjnv8
+
+## Week 6 Solution
+
+* **Video will be posted soon**
+* This is the [code diff](https://github.com/harvard-datamatch/bootcamp/commit/bca90a4373dce8d648ec5dd4f2097e434ec74fc8) that I made
+    * Note that these updated rules don't make our database bulletproof, there are still some security holes that are vulnerable to attacks. Feel free to patch these however you like!
+* You can access the rest of the files for that week's solution [here](https://github.com/harvard-datamatch/bootcamp/tree/week6-solution)
