@@ -14,9 +14,9 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 ## Week 5 Solution
 
-* **Video and solutions will be posted after week 5's soft deadline**
-* This is the [code diff]() that I made
-* You can access the rest of the files for that week's solution [here]()
+* **Video will be posted soon**
+* This is the [code diff](https://github.com/harvard-datamatch/bootcamp/commit/8ee0dd48af84e15d8f3267b5a24a17a4f1c7f610) that I made
+* You can access the rest of the files for that week's solution [here](https://github.com/harvard-datamatch/bootcamp/tree/week5-solution)
 
 ## Firebase Security Rules
 
