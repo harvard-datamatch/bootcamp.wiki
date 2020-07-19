@@ -96,7 +96,7 @@ I didn't touch upon this in the video, but **if Cloud Functions are so isolated 
 
 Link to [Video](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laaa8h3UbqKUFnk1vzMCrz--s2LuhyzT1K8GE?startTime=1594181528000)
 
-The code diff for this video: https://github.com/harvard-datamatch/bootcamp/commit/57b04e56b0992d0480742d2f3bff9bb1bd2a6c54
+The code diff for this video: https://github.com/harvard-datamatch/bootcamp/commit/383b1558dc9174861be68206aacb6b4317537a53
 
 ### Environment Variables
 
