@@ -84,9 +84,9 @@ Create a new Firebase project `tic-tac-toe` and host your Tic Tac Toe React app 
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/m1qe1AT3aHrbe9oc9) when you're done! It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/t5wBzpZQzwXZd6vj9) when you're done! It'll notify us to review your work and let us know you finished.
 
-Form link: https://forms.gle/m1qe1AT3aHrbe9oc9
+Form link: https://forms.gle/t5wBzpZQzwXZd6vj9
 
 ## Credits/Resources
 Task #3 is adapted from https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
