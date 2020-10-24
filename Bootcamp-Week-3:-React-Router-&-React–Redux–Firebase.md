@@ -14,12 +14,14 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/1r
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
+<!--
 ## Week 2 Solution
 
 * [Video link](https://harvard.zoom.us/rec/share/x8F_aIjw-HpIGYHMtlzwfu0aPoPBeaa8gHRPr6AKyh734Wf3uQ2ACxo95kLCwDtI?startTime=1592543405000) for explanation of required parts
 * Changes I made [code diff](https://github.com/harvard-datamatch/bootcamp/commit/a6a65a3d2c997b79b2a427e1a84b83dad3580518)
 * If you want to browse [CardViewer.js](https://github.com/harvard-datamatch/bootcamp/blob/week2-solution/src/CardViewer.js) and [all files](https://github.com/harvard-datamatch/bootcamp/tree/week2-solution/)
 * Additional/Optional tasks: [code diff](https://github.com/harvard-datamatch/bootcamp/commit/dcc5dee6db4ca81b347f63cafc6d3df5be0a0fa8) and [all files](https://github.com/harvard-datamatch/bootcamp/tree/week2-extras)
+-->
 
 ## React Router
 
