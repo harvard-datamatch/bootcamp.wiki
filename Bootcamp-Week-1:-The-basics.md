@@ -84,7 +84,7 @@ Create a new Firebase project `tic-tac-toe` and host your Tic Tac Toe React app 
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/t5wBzpZQzwXZd6vj9) when you're done! It'll notify us to review your work and let us know you finished.
+Fill out this [form](https://forms.gle/t5wBzpZQzwXZd6vj9) when you're done!
 
 Form link: https://forms.gle/t5wBzpZQzwXZd6vj9
 
