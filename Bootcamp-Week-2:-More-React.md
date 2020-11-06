@@ -1,4 +1,5 @@
 **Deadline: November 14th, 1PM ET**
+
 For the remaining weeks of the bootcamp, we will work towards building a flashcards application, like [Quizlet](https://quizlet.com/). The React tutorial may have been a lot in one go for many of you, so this week we're going to try to solidify your foundations of React. Make sure you are in the Slack (link [here](https://github.com/harvard-datamatch/bootcamp/wiki#getting-help)) to get reminders about office hours!
 
 This week's material is much more involved and a lot more open-ended! Feel free to use the Slack, the #week2 channel to ask questions and also collaborate with each other: sharing ideas, bugs, errors, etc. There is no "honor code" or whatever, but copying code from each other will defeat the purpose of doing this bootcamp at all.
