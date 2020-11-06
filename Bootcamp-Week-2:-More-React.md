@@ -91,13 +91,13 @@ In the CardViewer component:
 
 1. (Medium) Make the left/right arrow keys work like pressing the previous/next card buttons. Here's a hint: https://stackoverflow.com/questions/37440408/how-to-detect-esc-key-press-in-react-and-how-to-handle-it/46123962 (requires component lifecycle functions).
 
-Feel free to add your on pizzazz and styling, but keep the core functionality the same. If you aren't sure if you should change something, please contact me :)
+Feel free to add your on pizzazz and styling, but keep the core functionality the same. If you aren't sure if you should change something, please contact us :)
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/kLJ75QfgTkQaeriU7) when you're done! It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/fyL31cpabatapEbG9) when you're done! It'll notify us to review your work and let me know you finished.
 
-Form link: https://forms.gle/kLJ75QfgTkQaeriU7
+Form link: https://forms.gle/fyL31cpabatapEbG9
 
 ## Credits/Resources
 CardViewer component is inspired by and adapted from CS50 Beyond's React curriculum: https://cs50.harvard.edu/beyond/2019/#react
