@@ -49,6 +49,8 @@ We are now going to implement the first part of the CardEditor component, focusi
 ### TASK #2
 Follow the video for the implementation of the first part of the CardEditor component. If you weren't able to catch some of my code, here are the changes I've made so far: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/d96f7ae787af6756a2a181c013bbaa61952361eb). You'll want to at the green highlighted changes, the code that I added.
 
+Now's a good time to push your changes if you haven't yet! 
+
 ### Additional Resources
 (optional, but helpful)
 * Using the map function with lists in React: https://reactjs.org/docs/lists-and-keys.html and optional section of last week's React [tutorial](https://reactjs.org/tutorial/tutorial.html#showing-the-past-moves)
@@ -70,7 +72,7 @@ Follow the video for the implementation of the final part of the CardEditor comp
 * Conditional Rendering deep dive: https://reactjs.org/docs/conditional-rendering.html
 
 ## TASK #4: Implement the CardViewer component
-Now, it's your turn to implement the CardViewer component! Take a look at this Quizlet set: https://quizlet.com/55069898/flashcards for guidance/inspiration. Here are the guidelines/specifications to what you'll be implementing:
+Now, it's your turn to implement the CardViewer component! Take a look at this Quizlet set: https://quizlet.com/55069898/flashcards for guidance/inspiration. Again, make sure to be pushing your changes to GitHub as you go, whenever you reach a natural point to do so. Here are the guidelines/specifications to what you'll be implementing:
 
 1. Show the front side first, and when you click the flashcard, it'll flip to the back side (and vice versa).
 
@@ -84,7 +86,7 @@ Moreover, we need to fix the following bug in the CardEditor component:
 
 1. (Optional, for future iterations) Prevent user from going to CardViewer if all cards are removed in the CardEditor OR prevent user from removing all cards. (I implemented the latter)
 
-If you have any questions, clarifications, etc., email me, Slack me, or come out to my [office hours](https://calendar.google.com/calendar/embed?src=college.harvard.edu_q52q8udlj9htd7jei4273m8eqc%40group.calendar.google.com&ctz=America%2FLos_Angeles) (times in Pacific time)!
+If you have any questions, clarifications, etc., email us, Slack us, or come out to my our [office hours](https://calendar.google.com/calendar/u/3?cid=YjhpNTQxM29mYXU0bjUxZzdzZTJnczk0ajBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)!
 
 ### Additional (totally optional) tasks
 I've created a bunch of additional tasks that I think are interesting to implement. I've also noted their difficulty: easy, medium, or hard. So, make sure to keep that in mind before trying to implement an additional task. Feel free to run ideas by me also!
@@ -107,7 +109,7 @@ Feel free to add your on pizzazz and styling, but keep the core functionality th
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/fyL31cpabatapEbG9) when you're done! It'll notify us to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/fyL31cpabatapEbG9) when you're done! It'll notify us to review your work and let me know you finished. Make sure you've pushed all your changes to GitHub!
 
 Form link: https://forms.gle/fyL31cpabatapEbG9
 
