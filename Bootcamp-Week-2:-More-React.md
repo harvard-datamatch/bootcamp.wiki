@@ -6,7 +6,7 @@ This week's material is much more involved and a lot more open-ended! Feel free 
 
 ## Setting up Git & GitHub
 
-Before we start, there's one last set-up portion we need! We want you to get practice with Git and GitHub since we use these tools to manage the Datamatch codebase. Complete the following:
+Before we start, there's one last set-up portion! We want you to get practice with Git and GitHub since we use these tools to manage the Datamatch codebase. Complete the following:
 1. [Create a GitHub account](https://github.com/join) if you don't have one already.
 1. If you don't have Git set up (if you don't know, type `git version` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git).
 1. On [GitHub](https://github.com/), create a new repository by clicking the plus sign in the top right and selecting "New repository". Give your bootcamp repo a name (can simply be "bootcamp"). Leave all other settings as default and click "Create repository"! You should now be at a the GitHub page for your repository.
