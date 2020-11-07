@@ -14,7 +14,7 @@ Before we start, there's one last set-up portion we need! We want you to get pra
 1. On the GitHub page for your repo, copy the link under "Quick setup". Still in your bootcamp project directory, run `git remote add origin _____` (fill in the blank with the link you copied, e.g. https://github.com/ashleyzhuang/bootcamp.git) to essentially connect your local repo with the one you created on GitHub.
 1. Run `git push --set-upstream origin master`. You should now see all your local files on the GitHub page! 
 
-Great, now we have the repository for your bootcamp project set up! As you go through this week's material and later weeks, make sure to add, commit, and push your changes intermittently as you code whenever it feels appropriate (e.g. you just completed adding a new feature). To do so, run `git add .`, then `git commit -m "Some commit message message here"`, then `git push` in your project directory. Make sure your commit message adequately describes the changes you're committing!
+Great, now we have the repository for your bootcamp project set up! As you go through this week's material and later weeks, make sure to add, commit, and push your changes as you code whenever it feels appropriate (e.g. you just completed adding a new feature). To do so, run `git add .`, then `git commit -m "Some commit message message here"`, then `git push` in your project directory. Make sure your commit message adequately describes the changes you're committing!
 
 ## Video
 
