@@ -4,6 +4,12 @@ For the remaining weeks of the bootcamp, we will work towards building a flashca
 
 This week's material is much more involved and a lot more open-ended! Feel free to use the Slack to ask questions and also collaborate with each other: sharing ideas, bugs, errors, etc. There is no "honor code" or whatever, but copying code from each other will defeat the purpose of doing this bootcamp at all.
 
+## Setting up Git & GitHub
+
+Before we start, there's one last set-up portion we need! We want you to get practice with Git and GitHub since we use these tools to manage the Datamatch codebase. Complete the following:
+1. If you don't have Git set up (if you don't know, type `git version` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git).
+2. [Create a GitHub account](https://github.com/join) if you don't have one already
+
 ## Video
 
 I've split up the video into many parts, so it is manageable to watch and easier to digest. It may feel like a lot more material this week, but it's because last week's material was majority the React tutorial. This week and future weeks, there won't be written tutorials and much more of me "lecturing," explaining concepts, and live programming.
