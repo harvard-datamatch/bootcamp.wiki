@@ -8,7 +8,8 @@ This week's material is much more involved and a lot more open-ended! Feel free 
 
 Before we start, there's one last set-up portion we need! We want you to get practice with Git and GitHub since we use these tools to manage the Datamatch codebase. Complete the following:
 1. If you don't have Git set up (if you don't know, type `git version` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git).
-2. [Create a GitHub account](https://github.com/join) if you don't have one already
+2. [Create a GitHub account](https://github.com/join) if you don't have one already.
+3. 
 
 ## Video
 
