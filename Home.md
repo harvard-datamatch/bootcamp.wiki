@@ -15,7 +15,7 @@ Every week, there will be a handful of tasks required to finish that week's mate
 About 2-5 hours a week, depending on your prior experiences. It might take you more time in reality to really grasp concepts, but the more you put into this, the more you will get out of it. There will be plenty of extra opportunities and tasks I will post, which are 100% optional. Again, if you need more time to complete material, everything is recorded, so it can be completed at your own pace. Just let me know!
 
 ## Getting help
-We will be hosting "office hours," where people can drop in and ask questions about tasks, bugs, conceptual misunderstandings or confusions, any questions in general or to just hang out! You can also reach us via email and on [Slack](https://join.slack.com/t/hcsdatamatch/shared_invite/zt-i6nt9zfp-d1XIBR6WgEmE6KV3l_5ebQ) (preferably Slack).
+We will be hosting "[office hours](https://calendar.google.com/calendar/u/3?cid=YjhpNTQxM29mYXU0bjUxZzdzZTJnczk0ajBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)," where people can drop in and ask questions about tasks, bugs, conceptual misunderstandings or confusions, any questions in general or to just hang out! You can also reach us via email and on [Slack](https://join.slack.com/t/hcsdatamatch/shared_invite/zt-i6nt9zfp-d1XIBR6WgEmE6KV3l_5ebQ) (preferably Slack).
 
 ## What is Datamatch?
 Read more about it on our website [http://datamatch.me/](http://datamatch.me/)!
