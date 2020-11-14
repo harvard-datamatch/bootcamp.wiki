@@ -81,8 +81,6 @@ Create 2 decks of flashcards, each deck with a `name` and `cards` attribute. The
 
 * A small hint (do try out the task on your own first!): https://pastebin.com/CUiWLYfj
 
-**Note: this task has its own submission form: https://forms.gle/BJHt6XEYibqsV87J8**
-
 ### Resources
 
 More on structuring your Firebase data: https://firebase.google.com/docs/database/web/structure-data
