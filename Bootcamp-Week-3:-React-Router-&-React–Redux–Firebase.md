@@ -1,13 +1,11 @@
-**Soft deadline: June 22nd**
-
-This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
+This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of our office hours to ask questions! Let's get into this week's material.
 
 ## Video
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
 * [React Router](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
-* [Intro to Firebase Realtime Database](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
+* [Intro to Firebase Realtime Database](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000) (no need to watch this unless you missed our meeting on 11/14)
 * [React-Redux-Firebase](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
@@ -65,7 +63,7 @@ Come out to my office hours, if this still doesn't make sense, or email/Slack me
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
 
-## Intro to Firebase Realtime Database
+## Intro to Firebase Realtime Database (no need to do this section unless you missed our meeting on 11/14)
 
 Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 
@@ -75,7 +73,9 @@ We need a way to save flashcard data permanently and persistently in a database.
 
 ### TASK: Add flashcards to database
 
-Create 2 decks of flashcards, each deck with a `name` and `cards` attribute. The `name` attribute will be a string and the `cards` attribute will be a list/array of 3 cards in your Firebase Realtime Database. *(I know I mentioned 5 cards per deck in the video, but feel free to do only 3.)* Each card should be an object that has a `front` and `back` attribute (just like the internal state in our `App` component). All your sets of flashcards should go under the same `flashcards` (or similarly named) path. You will also need to come up with a key for both of your flashcards decks (can be as simple as `deck1` and `deck2`). Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8).
+Create 2 decks of flashcards, each deck with a `name` and `cards` attribute. The `name` attribute will be a string and the `cards` attribute will be a list/array of 3 cards in your Firebase Realtime Database. *(I know I mentioned 5 cards per deck in the video, but feel free to do only 3.)* Each card should be an object that has a `front` and `back` attribute (just like the internal state in our `App` component). All your sets of flashcards should go under the same `flashcards` (or similarly named) path. You will also need to come up with a key for both of your flashcards decks (can be as simple as `deck1` and `deck2`). 
+
+<!-- Export your database as a JSON and submit to this [form](https://forms.gle/BJHt6XEYibqsV87J8). -->
 
 * A small hint (do try out the task on your own first!): https://pastebin.com/CUiWLYfj
 
@@ -135,6 +135,6 @@ Want to learn more about Redux? https://redux.js.org/introduction/getting-starte
 
 (Make sure to fill out the Intro to Firebase Realtime Database form separately!!!!)
 
-Fill out this [form](https://forms.gle/SgYMy3gGYhGyrZM78) when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/SgYMy3gGYhGyrZM78) when you're done! Make sure to deploy your app, so we can take a look. It'll notify us to review your work and let us know you finished.
 
 Form link: https://forms.gle/SgYMy3gGYhGyrZM78
