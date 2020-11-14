@@ -65,7 +65,7 @@ Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-st
 
 ## Intro to Firebase Realtime Database 
 
-*No need to do this section unless you missed our meeting on 11/14!*
+**No need to do this section unless you missed our meeting on 11/14!**
 
 Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 
