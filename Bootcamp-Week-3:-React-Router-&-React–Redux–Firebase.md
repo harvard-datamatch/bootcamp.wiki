@@ -63,7 +63,9 @@ Come out to my office hours, if this still doesn't make sense, or email/Slack me
 
 Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-start
 
-## Intro to Firebase Realtime Database (no need to do this section unless you missed our meeting on 11/14)
+## Intro to Firebase Realtime Database 
+
+*No need to do this section unless you missed our meeting on 11/14!*
 
 Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
 
@@ -132,8 +134,6 @@ Moreover, what is Redux? In simple terms, you can think of it as a global state 
 Want to learn more about Redux? https://redux.js.org/introduction/getting-started
 
 ## Once you're done
-
-(Make sure to fill out the Intro to Firebase Realtime Database form separately!!!!)
 
 Fill out this [form](https://forms.gle/SgYMy3gGYhGyrZM78) when you're done! Make sure to deploy your app, so we can take a look. It'll notify us to review your work and let us know you finished.
 
