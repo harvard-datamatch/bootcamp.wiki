@@ -224,6 +224,6 @@ Implement the Homepage component. We've already created the data that the Homepa
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/Egnt17rMXS7GjjmJA) when you're done! Make sure to deploy your app, so I can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/Egnt17rMXS7GjjmJA) when you're done! Make sure to deploy your app and push your changes to GitHub (be sure to be doing this as you go), so we can take a look. It'll notify me to review your work and let me know you finished.
 
 Form link: https://forms.gle/Egnt17rMXS7GjjmJA
