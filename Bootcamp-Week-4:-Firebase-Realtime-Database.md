@@ -1,4 +1,4 @@
-**Soft deadline: July 1st**
+**Deadline: 12/5 1 PM ET**
 
 This week, we will be retrieving and saving our flashcards data into Firebase Realtime Database. This allows us to have many different decks of flashcards and allow you to access saved flashcards that other people have created. This is a super exciting week to bring lots of what we've learned together, and it's a good amount of material, so try to start early! As usual, if you're stumped, try to come out to one of my office hours to ask questions.
 
@@ -6,7 +6,7 @@ This week, we will be retrieving and saving our flashcards data into Firebase Re
 
 I've split up the videos into as reasonable as possible parts and tried to keep them concise, but there's just a lot of material and so there are longer videos this week. Videos are also linked below in their respective sections.
 * Higher-order Components Introduction
-  * [withRouter](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000)
+  * [withRouter](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000) (Optional if you attended 11/21 meeting)
   * [connect](https://harvard.zoom.us/rec/share/z5BaD7rt0mZJH4X16hDmeZ4NMri6aaa8hnIeq_RfyEuZ0NN-tIf5KgaVJ9dj5Ee8?startTime=1592976501000)
   * [firebaseConnect](https://harvard.zoom.us/rec/share/7MwvDIju2EpJTLPuywLxV78uLMfBX6a8h3dNqfIMzUfKYPlyJgHUk_QlOO2p4RJj?startTime=1592981305000)
 * [CardViewer component](https://harvard.zoom.us/rec/share/6sZcdo3-0mdLaJXR4liGU_Y8AKv-T6a81SJNrvUIy6HqD29Robu4_vlO4up5b7c?startTime=1593036875000)
@@ -36,7 +36,7 @@ Now that we have Firebase Realtime Database and a Redux store, our components ne
 
 ### withRouter(Component)
 
-Link to Video on `withRouter`: [Video](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000)
+Link to Video on `withRouter`: [Video](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000) (Optional if you attended 11/21 meeting)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2b178b6634ef232e9d7db738818497d859806924)
 
