@@ -6,7 +6,7 @@ With every coding project, there requires a bit of setup needed to make sure you
 
 You can find the video link for this week here: [Video](https://www.youtube.com/watch?v=BaRik_J8iTw)
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/1ikiyvYb07cFTYRjf4T1JYjDea9l9o-6jFJHw97ndN-Y/edit?usp=sharing)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1mkl8D5AvCM1e6jiS77IW8m82SEHFwc9hTgtINscDfgM/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
