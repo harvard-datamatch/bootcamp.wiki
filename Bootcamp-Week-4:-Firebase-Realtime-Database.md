@@ -6,21 +6,21 @@ This week, we will be retrieving and saving our flashcards data into Firebase Re
 
 I've split up the videos into as reasonable as possible parts and tried to keep them concise, but there's just a lot of material and so there are longer videos this week. Videos are also linked below in their respective sections.
 * Higher-order Components Introduction
-  * [withRouter](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000) (Optional if you attended 11/21 meeting)
-  * [connect](https://harvard.zoom.us/rec/share/z5BaD7rt0mZJH4X16hDmeZ4NMri6aaa8hnIeq_RfyEuZ0NN-tIf5KgaVJ9dj5Ee8?startTime=1592976501000)
-  * [firebaseConnect](https://harvard.zoom.us/rec/share/7MwvDIju2EpJTLPuywLxV78uLMfBX6a8h3dNqfIMzUfKYPlyJgHUk_QlOO2p4RJj?startTime=1592981305000)
-* [CardViewer component](https://harvard.zoom.us/rec/share/6sZcdo3-0mdLaJXR4liGU_Y8AKv-T6a81SJNrvUIy6HqD29Robu4_vlO4up5b7c?startTime=1593036875000)
-* [CardEditor component](https://harvard.zoom.us/rec/share/45NyEK3Tx39JRonMx2-HY_YqRoj9T6a81SgY-vNYzhzTeNofc4DVKZfFRwP2IYth?startTime=1593040362000)
-* [Homepage](https://harvard.zoom.us/rec/share/1ehHJq7fz3lIBbOVtmrkS6QYJ5vsaaa8hiEd_aBfzh5Wx00UL-PvbHXjckXsLOzS?startTime=1593044954000)
+  * [withRouter](https://www.youtube.com/watch?v=C90R9MBwO-U) (Optional if you attended 11/21 meeting)
+  * [connect](https://www.youtube.com/watch?v=sKsFl65lfTA)
+  * [firebaseConnect](https://www.youtube.com/watch?v=gfF6AvjoI7w)
+* [CardViewer component](https://www.youtube.com/watch?v=JUMzql6ToZI)
+* [CardEditor component](https://www.youtube.com/watch?v=3QA5Wp6D_ww)
+* [Homepage](https://www.youtube.com/watch?v=9RPQ-_002qw)
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/15ZMKr4Cvuy8w7yDKhyQiv6FsaqImVyDJprVHHWif6hc/edit#slide=id.g85456df69b_0_457)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1T_wUHmQo6aA7iUOuJjWxcwdJC_tVuU3vxAPXX3QFczw/edit?usp=sharing)
 
 **I also tried to recap a lot of the video in writing in the transcript this week, so if the video doesn't make sense the first time around, see if the transcript explanations can supplement it!**
 
 <!--
 ## Week 3 Solution
 
-* [Video](https://harvard.zoom.us/rec/share/zsl6LZ6r92NJYqfC02DPRrItEIH-T6a8gSdPr6EJzUzNTdE3t8hFu7xEW2U4UrTC?startTime=1593294130000) explaining how to actually manually add data to Firebase Realtime Database (and goes over `Homepage` component)
+* [Video](https://www.youtube.com/watch?v=L_qkAtqu3BA) explaining how to actually manually add data to Firebase Realtime Database (and goes over `Homepage` component)
 * This is what my Firebase Realtime Database looked like: [JSON](https://pastebin.com/RqaAQ8Td)
 * [Homepage code](https://github.com/harvard-datamatch/bootcamp/commit/fd107bb4b2ef521b1f91285199dece40b94d8724)
 * If you want to browse all of week 3 files: [link](https://github.com/harvard-datamatch/bootcamp/tree/week3-solution)
@@ -36,7 +36,7 @@ Now that we have Firebase Realtime Database and a Redux store, our components ne
 
 ### withRouter(Component)
 
-Link to Video on `withRouter`: [Video](https://harvard.zoom.us/rec/share/2ZB1IZTfyzhLRpXM8hD5XvUdHaX4aaa82nAa_fIPy0n3GvWjO6OqukDUNUl6sFWN?startTime=1592973792000) (Optional if you attended 11/21 meeting)
+Link to Video on `withRouter`: [Video](https://www.youtube.com/watch?v=C90R9MBwO-U) (Optional if you attended 11/21 meeting)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/2b178b6634ef232e9d7db738818497d859806924)
 
@@ -53,7 +53,7 @@ Documentation on `withRouter`: https://reacttraining.com/react-router/core/api/w
 
 ### connect(mapStateToProps)(Component)
 
-Link to Video on `connect`: [Video](https://harvard.zoom.us/rec/share/z5BaD7rt0mZJH4X16hDmeZ4NMri6aaa8hnIeq_RfyEuZ0NN-tIf5KgaVJ9dj5Ee8?startTime=1592976501000)
+Link to Video on `connect`: [Video](https://www.youtube.com/watch?v=sKsFl65lfTA)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/57bea763ce273738d6c4ed98bcfd24647bf63ebe)
 
@@ -74,7 +74,7 @@ Documentation on `connect`: https://react-redux.js.org/api/connect
 
 ### firebaseConnect([])(Component)
 
-Link to Video on `firebaseConnect`: [Video](https://harvard.zoom.us/rec/share/7MwvDIju2EpJTLPuywLxV78uLMfBX6a8h3dNqfIMzUfKYPlyJgHUk_QlOO2p4RJj?startTime=1592981305000)
+Link to Video on `firebaseConnect`: [Video](https://www.youtube.com/watch?v=gfF6AvjoI7w)
 
 Code diff: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/95fd91d39916095df0e7f72b72ac5d14d3705519)
 
@@ -97,7 +97,7 @@ The order in which we compose higher-order components is important also, so make
 
 ## CardViewer component
 
-Link to Video on CardViewer component: [Video](https://harvard.zoom.us/rec/share/6sZcdo3-0mdLaJXR4liGU_Y8AKv-T6a81SJNrvUIy6HqD29Robu4_vlO4up5b7c?startTime=1593036875000)
+Link to Video on CardViewer component: [Video](https://www.youtube.com/watch?v=JUMzql6ToZI)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/3e4e5897f587b5d07c323e12decf0f9c33c61fe6)
 
@@ -163,7 +163,7 @@ Now, back to `deck && deck.name`. If `deck` is `undefined`, since `undefined` is
 
 ## CardEditor component
 
-Link to Video on CardEditor component: [Video](https://harvard.zoom.us/rec/share/45NyEK3Tx39JRonMx2-HY_YqRoj9T6a81SgY-vNYzhzTeNofc4DVKZfFRwP2IYth?startTime=1593040362000)
+Link to Video on CardEditor component: [Video](https://www.youtube.com/watch?v=3QA5Wp6D_ww)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/5b9e829954a73c994e19577b99d37c89e0e9049a)
 
@@ -183,7 +183,7 @@ A callback function is a function that gets executed right after another functio
 
 ## Homepage component
 
-Link to Video on Homepage component: [Video](https://harvard.zoom.us/rec/share/1ehHJq7fz3lIBbOVtmrkS6QYJ5vsaaa8hiEd_aBfzh5Wx00UL-PvbHXjckXsLOzS?startTime=1593044954000)
+Link to Video on Homepage component: [Video](https://www.youtube.com/watch?v=9RPQ-_002qw)
 
 The code changes I made for this section: [Github link](https://github.com/harvard-datamatch/bootcamp/commit/6254c58d6dfeea7ef55c02a0e49e6d78a38c1657)
 
