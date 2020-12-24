@@ -21,17 +21,17 @@ Great, now we have the repository for your bootcamp project set up! As you go th
 I've split up the video into many parts, so it is manageable to watch and easier to digest. It may feel like a lot more material this week, but it's because last week's material was majority the React tutorial. This week and future weeks, there won't be written tutorials and much more of me "lecturing," explaining concepts, and live programming.
 
 You can find the video link for this week here:
-* [Part 1](https://harvard.zoom.us/rec/play/6cF7I-H9qzw3H9CUsASDAv5-W9S_KamshyBN8_JbyEbhUXgLMFf0N-YVM7BPISIaPVsklUAuogQKvxTr?startTime=1590967389000)
-* [Part 2](https://harvard.zoom.us/rec/play/vsUlf7ys-2g3GofH5QSDAvUsW9W-LKqshCUdqaZbzh20AiFQO1emZrEVYrdwVYkZbxHfQB0IRI-qQ6Xc?autoplay=true&startTime=1590990447000)
-* [Part 3](https://harvard.zoom.us/rec/play/tZN8IbyhqjM3HIWTtgSDAfV_W9S8La-s1SdK_qYFzxnjAHkEZFCgNLBHZgw6kioN0E3ZQxkYn8Cs4wM?autoplay=true&startTime=1591071239000)
+* [Part 1](https://www.youtube.com/watch?v=JIXDfV-Lkw0)
+* [Part 2](https://www.youtube.com/watch?v=vxBOxks1Wps)
+* [Part 3](https://www.youtube.com/watch?v=yOXSa1sDwaY)
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/1z4DyAoMKNIGowHxTASTfeCpPRAZ4OqN-t5KkNVk_M7A/edit?usp=sharing)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1TL4woj-orPv5Q0l3KFCxh2kwIUno9VxNvs42TIPjF4A/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 ## Review of React concepts
 
-Link to Part 1: [Video](https://harvard.zoom.us/rec/play/6cF7I-H9qzw3H9CUsASDAv5-W9S_KamshyBN8_JbyEbhUXgLMFf0N-YVM7BPISIaPVsklUAuogQKvxTr?startTime=1590967389000)
+Link to Part 1: [Video](https://www.youtube.com/watch?v=JIXDfV-Lkw0)
 
 The first thing we're going to do this week is review some React concepts. So, go ahead and watch the video; it's the shorter one out of the three. It also introduces the two parts of the flashcards application we are implementing this week. You will also get a peak at how React hooks into the HTML to dynamically change the contents of the HTML/webpage.
 
@@ -42,7 +42,7 @@ The first thing we're going to do this week is review some React concepts. So, g
 
 ## Map & Controlled Components/Inputs
 
-Link to Part 2: [Video](https://harvard.zoom.us/rec/play/vsUlf7ys-2g3GofH5QSDAvUsW9W-LKqshCUdqaZbzh20AiFQO1emZrEVYrdwVYkZbxHfQB0IRI-qQ6Xc?autoplay=true&startTime=1590990447000)
+Link to Part 2: [Video](https://www.youtube.com/watch?v=vxBOxks1Wps)
 
 We are now going to implement the first part of the CardEditor component, focusing on rendering the flashcards in a table first (using the map function) and then creating controlling inputs to add new flashcards so that we have control over their state.
 
@@ -60,7 +60,7 @@ Now's a good time to push your changes if you haven't yet!
 
 ## Button onClick & Conditional Rendering
 
-Link to Part 3: [Video](https://harvard.zoom.us/rec/play/tZN8IbyhqjM3HIWTtgSDAfV_W9S8La-s1SdK_qYFzxnjAHkEZFCgNLBHZgw6kioN0E3ZQxkYn8Cs4wM?autoplay=true&startTime=1591071239000)
+Link to Part 3: [Video](https://www.youtube.com/watch?v=yOXSa1sDwaY)
 
 Welcome to the last video, kudos for making it this far! We'll be implementing the add/delete buttons, which should finalize the CardEditor component for now. We also cover conditional rendering, when we have to render both the CardEditor component and CardViewer component and switch between them.
 
