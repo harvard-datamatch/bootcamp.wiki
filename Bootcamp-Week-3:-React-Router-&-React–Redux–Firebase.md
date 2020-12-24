@@ -6,18 +6,18 @@ This week, we will be working on expanding our basic React application to allow 
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* [React Router](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
-* [Intro to Firebase Realtime Database](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000) (no need to watch this unless you missed our meeting on 11/14)
-* [React-Redux-Firebase](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
+* [React Router](https://www.youtube.com/watch?v=G_9kydzSncs)
+* [Intro to Firebase Realtime Database](https://www.youtube.com/watch?v=XFC_mOebddc) (no need to watch this unless you missed our meeting on 11/14)
+* [React-Redux-Firebase](https://www.youtube.com/watch?v=gOaa29leKno)
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/1rl0k_TTZVtRT2na2vG7wVnIy2ntcSQ9eKZM6giQJ9oU/edit?usp=sharing)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1vgbjNxhsDT0EQfn8lz4HMwe9Pb_hshKro10r8BvU0Sc/edit?usp=sharing)
 
 Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 <!--
 ## Week 2 Solution
 
-* [Video link](https://harvard.zoom.us/rec/share/x8F_aIjw-HpIGYHMtlzwfu0aPoPBeaa8gHRPr6AKyh734Wf3uQ2ACxo95kLCwDtI?startTime=1592543405000) for explanation of required parts
+* [Video link](https://www.youtube.com/watch?v=xRojH36dQLY) for explanation of required parts
 * Changes I made [code diff](https://github.com/harvard-datamatch/bootcamp/commit/a6a65a3d2c997b79b2a427e1a84b83dad3580518)
 * If you want to browse [CardViewer.js](https://github.com/harvard-datamatch/bootcamp/blob/week2-solution/src/CardViewer.js) and [all files](https://github.com/harvard-datamatch/bootcamp/tree/week2-solution/)
 * Additional/Optional tasks: [code diff](https://github.com/harvard-datamatch/bootcamp/commit/dcc5dee6db4ca81b347f63cafc6d3df5be0a0fa8) and [all files](https://github.com/harvard-datamatch/bootcamp/tree/week2-extras)
@@ -25,7 +25,7 @@ Below is a "transcript" of the major steps of the coding, so you can easily come
 
 ## React Router
 
-Link to Video on React Router: [Video](https://harvard.zoom.us/rec/share/_ZwpBr3uqElIBZ3o9HCFX7czJKvoT6a81ShPqfYImRvGGYi_H_9d_5qekzbE0Fal?startTime=1592089867000)
+Link to Video on React Router: [Video](https://www.youtube.com/watch?v=G_9kydzSncs)
 
 The easiest way to add multiple pages to your React application is to use a router; a router takes in requests from the user (the specific path/link the user wants) and dynamically renders the correct page (read React component) for the user.
 
@@ -69,9 +69,9 @@ Docs on React Router: https://reacttraining.com/react-router/web/guides/quick-st
 
 **No need to do this section unless you missed our meeting on 11/14!**
 
-Link to Video on Firebase Realtime Database: [Video](https://harvard.zoom.us/rec/play/7pYscrqrrTM3TNaQsgSDV6UvW9W0e6msgCgZ-fQKzEawBiUAYFWkYLYSZuPDQm5Gu6I822gzO9yMDE_2?autoplay=true&startTime=1592707427000)
+Link to Video on Firebase Realtime Database: [Video](https://www.youtube.com/watch?v=XFC_mOebddc)
 
-Link to slides: [Slides](https://docs.google.com/presentation/d/1mf_uNlE_GQ1bXQ9Ff_6b-Vr9mR0s9Cv3Mw_OZWH1uN4/edit?usp=sharing)
+Link to slides: [Slides](https://docs.google.com/presentation/d/1h7ZD_g9hoZWz23rFO9b5lZhdd8cJWd03oJFxOCEPydw/edit?usp=sharing)
 
 We need a way to save flashcard data permanently and persistently in a database. We will be using Firebase Realtime Database to do this! In short, Firebase Realtime Database is just a huge Javascript dictionary/object with strings, integers, and booleans as keys and values (called a JSON format).
 
@@ -89,7 +89,7 @@ More on structuring your Firebase data: https://firebase.google.com/docs/databas
 
 ## Setting up Firebase
 
-Link to Video on React/Firebase (and Redux) connection: [Video](https://harvard.zoom.us/rec/share/6uFpKIjy7WxJEpHutmDnVqQdJYHuX6a81CdNr6ZbzEx_oZgL2spvgf-DsPZY-snr?startTime=1592171607000)
+Link to Video on React/Firebase (and Redux) connection: [Video](https://www.youtube.com/watch?v=gOaa29leKno)
 
 There is some setup necessary to connect Firebase to our React Application. (We only set up Firebase hosting last week, so this week is actually connecting Firebase to React.)
 
