@@ -6,11 +6,11 @@ This week, we will be covering user authentication. This is all about user creat
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* [Part 1](https://harvard.zoom.us/rec/share/7uxtJomoyk5IEoXXz3qCf7QLT97CT6a80XMf8vcKzxwGYvdoCLEkSAbGxSasrpSH?startTime=1593451900000): What is User Authentication? Getting user registration to work.
-* [Part 2](https://harvard.zoom.us/rec/share/6fJRaKzfzUFLYZHr1mf-VpMhMba-T6a8h3BM-KcLzBmXIaVDhp20TcOPnr49TQgX?startTime=1593477004000): Walkthrough of User Authentication in the browser and making sure our React application waits for authentication data to load before it renders.
-* [Part 3](https://harvard.zoom.us/rec/share/yuJOMIjM2lxIYtbmsV7yB_diG7XLT6a80XNK_vMPy0zw9yd_48aIOjwDnX244d9L?startTime=1593489778000): Implement logout, Login page, and adding usernames to the user registration flow.
+* [Part 1](https://www.youtube.com/watch?v=SaTp_uemH18): What is User Authentication? Getting user registration to work.
+* [Part 2](https://www.youtube.com/watch?v=yxzmySTQuZs): Walkthrough of User Authentication in the browser and making sure our React application waits for authentication data to load before it renders.
+* [Part 3](https://www.youtube.com/watch?v=bXhEoKtI8Vo): Implement logout, Login page, and adding usernames to the user registration flow.
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/11wUujPXJLj-MoKtECN-6bQzmOJfN5Rpq4L-c3cwO9dQ/edit#slide=id.p)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/1_RsNdhJTYYxWU_Z7PHQX0mXMQB694k0TOxJn5ntHQqc/edit?usp=sharing)
 
 <!--
 ## Week 4 Solution
@@ -22,7 +22,7 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/11
 
 ## User Authentication Intro + Register Page
 
-Link to Video on User Auth/Register: [Video](https://harvard.zoom.us/rec/share/7uxtJomoyk5IEoXXz3qCf7QLT97CT6a80XMf8vcKzxwGYvdoCLEkSAbGxSasrpSH?startTime=1593451900000)
+Link to Video on User Auth/Register: [Video](https://www.youtube.com/watch?v=SaTp_uemH18)
 
 The code for this video can be found here: https://github.com/harvard-datamatch/bootcamp/commit/c2fc089e09b987b32dd3636c38b450cfb8553339
 
@@ -38,7 +38,7 @@ We also talked about Promises in Javascript. Promises seem very daunting at firs
 
 ## Register Browser Walkthrough + Waiting for User Auth to Load
 
-Link to [Video](https://harvard.zoom.us/rec/share/6fJRaKzfzUFLYZHr1mf-VpMhMba-T6a8h3BM-KcLzBmXIaVDhp20TcOPnr49TQgX?startTime=1593477004000)
+Link to [Video](https://www.youtube.com/watch?v=yxzmySTQuZs)
 
 The code for this video can be found here: https://github.com/harvard-datamatch/bootcamp/commit/b6a2cf1422962c9f262fc40dcb88f232c23632a6
 
@@ -53,7 +53,7 @@ Since validating a user (the `getAccountInfo` request) takes time over the netwo
 
 ## Logout/Login/Usernames for Registration
 
-Link to [Video](https://harvard.zoom.us/rec/share/yuJOMIjM2lxIYtbmsV7yB_diG7XLT6a80XNK_vMPy0zw9yd_48aIOjwDnX244d9L?startTime=1593489778000)
+Link to [Video](https://www.youtube.com/watch?v=bXhEoKtI8Vo)
 
 The code for this video can be found here: https://github.com/harvard-datamatch/bootcamp/commit/eaf5283fcf73a6b0e1e40955d35a288bb4fd12b7
 
