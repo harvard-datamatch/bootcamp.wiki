@@ -6,11 +6,11 @@ This week we’ll be covering security: how to protect your application’s data
 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
-* [Firebase Security Rules](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000): How to protect your Firebase Realtime Database with Security Rules
-* [Intro to Firebase Cloud Functions](https://harvard.zoom.us/rec/share/7-4tKqPRqTxJGLfXx0fAQI4HTsPcaaa8hHUc-PEOmRzYF88XIUL_y2JNXdiha_Yh?startTime=1594099440000): Covers cloud functions in the context of security conceptually and how to set them up in our application.
-* [Firebase Cloud Functions](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laaa8h3UbqKUFnk1vzMCrz--s2LuhyzT1K8GE?startTime=1594181528000): Write our first cloud function to get homepage data and call it from our React application
+* [Firebase Security Rules](https://www.youtube.com/watch?v=Azy8mRQ7XO0): How to protect your Firebase Realtime Database with Security Rules
+* [Intro to Firebase Cloud Functions](https://www.youtube.com/watch?v=WUUltiEs3VU): Covers cloud functions in the context of security conceptually and how to set them up in our application.
+* [Firebase Cloud Functions](https://www.youtube.com/watch?v=ZcLJCQy1Du8): Write our first cloud function to get homepage data and call it from our React application
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/17OQNkSMR7uQ0NJYxDFqmcATUxQb4ket3CGCKGSsrSPQ/edit?usp=sharing)
+You can find the slides here: [Slides](https://docs.google.com/presentation/d/17P3pAW2YCWGI8JjHBUapv4Wi6NCYqaT1LJ4ftomND0M/edit?usp=sharing)
 
 ## Week 5 Solution
 
@@ -20,7 +20,7 @@ You can find the slides here: [Slides](https://docs.google.com/presentation/d/17
 
 ## Firebase Security Rules
 
-Link to [Video](https://harvard.zoom.us/rec/share/-PxRBrTu02lOXpXnsh7-ApYjA966X6a81CQa-fMEy0qKkytm8VSmSuFzCCQ2aCtO?startTime=1594092157000)
+Link to [Video](https://www.youtube.com/watch?v=Azy8mRQ7XO0)
 
 The rules that I added this video: https://github.com/harvard-datamatch/bootcamp/commit/251d1fd3daf6c5848cc0d42039d1545be3e5197a
 
@@ -76,7 +76,7 @@ Here are some security rules to implement yourself:
 
 ## Intro to Firebase Cloud Functions + Set-up
 
-Link to [Video](https://harvard.zoom.us/rec/share/7-4tKqPRqTxJGLfXx0fAQI4HTsPcaaa8hHUc-PEOmRzYF88XIUL_y2JNXdiha_Yh?startTime=1594099440000)
+Link to [Video](https://www.youtube.com/watch?v=WUUltiEs3VU)
 
 In the context of security, Firebase Cloud Functions are functions that run Javascript code in isolated servers and have full access to our Firebase Realtime Database. If security rules are too difficult to write (or impossible to), cloud functions provide the necessary data protection and security needed to keep sensitive data out of the reach of malicious hands and only present cleaned, sanitized data.
 
@@ -94,7 +94,7 @@ I didn't touch upon this in the video, but **if Cloud Functions are so isolated 
 
 ## Firebase Cloud Functions
 
-Link to [Video](https://harvard.zoom.us/rec/share/uNJvEZrU2ENJHomUwUDxAfYiNa7laaa8h3UbqKUFnk1vzMCrz--s2LuhyzT1K8GE?startTime=1594181528000)
+Link to [Video](https://www.youtube.com/watch?v=ZcLJCQy1Du8)
 
 The code diff for this video: https://github.com/harvard-datamatch/bootcamp/commit/383b1558dc9174861be68206aacb6b4317537a53
 
