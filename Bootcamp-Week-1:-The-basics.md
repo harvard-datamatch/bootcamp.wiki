@@ -1,4 +1,4 @@
-**Deadline: November 5th**
+**Deadline: October 19th**
 
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully. We'll host office hours this week and next week, so if you're have trouble, just swing by one of our office hours or ask us via email or Slack.
 
