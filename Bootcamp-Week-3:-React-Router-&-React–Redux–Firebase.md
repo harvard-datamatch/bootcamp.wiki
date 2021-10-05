@@ -7,7 +7,7 @@ This week, we will be working on expanding our basic React application to allow 
 Again, the videos are split up as follows (they are also linked in their respective sections below):
 
 * [React Router](https://www.youtube.com/watch?v=G_9kydzSncs)
-* [Intro to Firebase Realtime Database](https://www.youtube.com/watch?v=XFC_mOebddc) (no need to watch this unless you missed our meeting on 11/14)
+* [Intro to Firebase Realtime Database](https://www.youtube.com/watch?v=XFC_mOebddc)
 * [React-Redux-Firebase](https://www.youtube.com/watch?v=gOaa29leKno)
 
 You can find the slides here: [Slides](https://docs.google.com/presentation/d/1vgbjNxhsDT0EQfn8lz4HMwe9Pb_hshKro10r8BvU0Sc/edit?usp=sharing)
