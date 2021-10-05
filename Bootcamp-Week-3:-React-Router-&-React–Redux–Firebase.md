@@ -1,4 +1,4 @@
-**Deadline: 11/21 at 1PM ET**
+**Deadline: 11/9 at 11:59PM ET**
 
 This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of our office hours to ask questions! Let's get into this week's material.
 
@@ -135,6 +135,6 @@ Want to learn more about Redux? https://redux.js.org/introduction/getting-starte
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/p9BBYXh8iPuUnfo6A) when you're done! Make sure to deploy your app and push your changes to GitHub (be sure to be doing this as you go), so we can take a look. Also, export your database as a JSON to upload to the form (click the 3 dots on the right corner of your Firebase Realtime Database).
+Fill out this [form](https://forms.gle/4N4UKVpC8Wssb14V8) when you're done! Make sure to deploy your app and push your changes to GitHub (be sure to be doing this as you go), so we can take a look. Also, export your database as a JSON to upload to the form (click the 3 dots on the right corner of your Firebase Realtime Database).
 
-Form link: https://forms.gle/p9BBYXh8iPuUnfo6A
+Form link: https://forms.gle/4N4UKVpC8Wssb14V8
