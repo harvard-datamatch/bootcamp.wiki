@@ -109,9 +109,9 @@ Feel free to add your on pizzazz and styling, but keep the core functionality th
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/fyL31cpabatapEbG9) when you're done! It'll notify us to review your work and let me know you finished. Make sure you've pushed all your changes to GitHub!
+Fill out this [form](https://forms.gle/YwsXsFmQT1rpmUdi6) when you're done! It'll notify us to review your work and let me know you finished. Make sure you've pushed all your changes to GitHub!
 
-Form link: https://forms.gle/fyL31cpabatapEbG9
+Form link: https://forms.gle/YwsXsFmQT1rpmUdi6
 
 ## Credits/Resources
 CardViewer component is inspired by and adapted from CS50 Beyond's React curriculum: https://cs50.harvard.edu/beyond/2019/#react
