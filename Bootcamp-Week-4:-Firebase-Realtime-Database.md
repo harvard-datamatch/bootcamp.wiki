@@ -1,4 +1,4 @@
-**Deadline: 11/9, 11:59 PM ET**
+**Deadline: 11/23, 11:59 PM ET**
 
 This week, we will be retrieving and saving our flashcards data into Firebase Realtime Database. This allows us to have many different decks of flashcards and allow you to access saved flashcards that other people have created. This is a super exciting week to bring lots of what we've learned together, and it's a good amount of material, so try to start early! As usual, if you're stumped, try to come out to one of my office hours to ask questions.
 
@@ -224,6 +224,6 @@ Implement the Homepage component. We've already created the data that the Homepa
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/Egnt17rMXS7GjjmJA) when you're done! Make sure to deploy your app and push your changes to GitHub (be sure to be doing this as you go), so we can take a look. It'll notify me to review your work and let me know you finished.
+Fill out this [form](https://forms.gle/QkmDgF8jg5JAwkpd8) when you're done! Make sure to deploy your app and push your changes to GitHub (be sure to be doing this as you go), so we can take a look. It'll notify me to review your work and let me know you finished.
 
-Form link: https://forms.gle/Egnt17rMXS7GjjmJA
+Form link: https://forms.gle/QkmDgF8jg5JAwkpd8
