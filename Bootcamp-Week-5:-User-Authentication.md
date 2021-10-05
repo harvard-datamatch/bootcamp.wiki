@@ -1,5 +1,3 @@
-**Soft deadline: July 8th**
-
 This week, we will be covering user authentication. This is all about user creation and logging in, how to manage if the user is logged in or not in our React application, and eventually logging out. As usual, if you're stumped, try to come out to one of my office hours to ask questions! Let's get into this week's material.
 
 ## Video
