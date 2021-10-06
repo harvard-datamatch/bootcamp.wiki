@@ -1,4 +1,4 @@
-Welcome to bootcamp for Datamatch's Web team! This is a 6 week bootcamp to expose you to the frameworks and tools used to build Datamatch itself. It will introduce you to many concepts used in industry and ways to think about system and security design.
+Welcome to bootcamp for Datamatch's Web team! This is a 6-part bootcamp to expose you to the frameworks and tools used to build Datamatch itself. It will introduce you to many concepts used in industry and ways to think about system and security design.
 
 Every week, there will be a video going over some concepts and some programming live. Then, there will be some tasks to finish, usually a new feature to implement and exercise your understanding of the material. You'll then submit what you have at the end of each week for us to review (mostly for completion) in the form posted. Each week's material will build upon each other (instead of mini disjoint projects).
 
