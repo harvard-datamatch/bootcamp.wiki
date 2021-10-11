@@ -6,7 +6,7 @@ This week, we will be retrieving and saving our flashcards data into Firebase Re
 
 I've split up the videos into as reasonable as possible parts and tried to keep them concise, but there's just a lot of material and so there are longer videos this week. Videos are also linked below in their respective sections.
 * Higher-order Components Introduction
-  * [withRouter](https://www.youtube.com/watch?v=C90R9MBwO-U) (Optional if you attended 11/21 meeting)
+  * [withRouter](https://www.youtube.com/watch?v=C90R9MBwO-U)
   * [connect](https://www.youtube.com/watch?v=sKsFl65lfTA)
   * [firebaseConnect](https://www.youtube.com/watch?v=gfF6AvjoI7w)
 * [CardViewer component](https://www.youtube.com/watch?v=JUMzql6ToZI)
