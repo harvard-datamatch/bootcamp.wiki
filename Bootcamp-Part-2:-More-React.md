@@ -8,11 +8,12 @@ This week's material is much more involved and a lot more open-ended! Feel free 
 
 Before we start, there's one last set-up portion! We want you to get practice with Git and GitHub since we use these tools to manage the Datamatch codebase. Complete the following:
 1. [Create a GitHub account](https://github.com/join) if you don't have one already.
-1. If you don't have Git set up (if you don't know, type `git config -l` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git). Make sure to also follow the ["Authenticating with GitHub from Git"](https://docs.github.com/en/get-started/quickstart/set-up-git#next-steps-authenticating-with-github-from-git) section.
+1. If you don't have Git set up (if you don't know, type `git version` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git). 
+1. Follow the ["Authenticating with GitHub from Git"](https://docs.github.com/en/get-started/quickstart/set-up-git#next-steps-authenticating-with-github-from-git) section of the GitHub setup guide.
 1. On [GitHub](https://github.com/), create a new repository by clicking the plus sign in the top right and selecting "New repository". Give your bootcamp repo a name (can simply be "bootcamp"). Leave all other settings as default and click "Create repository". You should now be at the GitHub page for your repository; leave this page open.
 1. In terminal or Git Bash, `cd` into your the directory with your bootcamp project (not the tic-tac-toe one). Run `git add .` and `git commit -m "First commit"`. Then run `git branch -M main` to set your default branch to main.
 1. On the GitHub page for your repo, copy the link under "Quick setup" (make sure to choose the appropriate link — HTTPS or SSH — for your setup). Still in your bootcamp project directory, run `git remote add origin _____` (fill in the blank with the link you copied, e.g. https://github.com/ashleyzhuang/bootcamp.git) to essentially connect your local repo with the one you created on GitHub.
-1. Run `git push --set-upstream origin master`. You should now see all your local files on the GitHub page! 
+1. Run `git push --set-upstream origin main`. You should now see all your local files on the GitHub page! 
 
 Great, now we have the repository for your bootcamp project set up! As you go through this week's material and later weeks, make sure to add, commit, and push your changes as you code whenever it feels appropriate (e.g. you just completed adding a new feature). To do so, run `git add .`, then `git commit -m "Some commit message message here"`, then `git push` in your project directory. Make sure your commit message adequately describes the changes you're committing!
 
