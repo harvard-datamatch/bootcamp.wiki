@@ -10,7 +10,7 @@ Before we start, there's one last set-up portion! We want you to get practice wi
 1. [Create a GitHub account](https://github.com/join) if you don't have one already.
 1. If you don't have Git set up (if you don't know, type `git version` in your terminal to check), follow the instructions [here](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/set-up-git).
 1. On [GitHub](https://github.com/), create a new repository by clicking the plus sign in the top right and selecting "New repository". Give your bootcamp repo a name (can simply be "bootcamp"). Leave all other settings as default and click "Create repository". You should now be at the GitHub page for your repository; leave this page open.
-1. In terminal or Git Bash, `cd` into your the directory with your bootcamp project (not the tic-tac-toe one). Run `git add .` and `git commit -m "First commit"`.
+1. In terminal or Git Bash, `cd` into your the directory with your bootcamp project (not the tic-tac-toe one). Run `git add .` and `git commit -m "First commit"`. Then run `git branch -M main` to set your default branch to main.
 1. On the GitHub page for your repo, copy the link under "Quick setup". Still in your bootcamp project directory, run `git remote add origin _____` (fill in the blank with the link you copied, e.g. https://github.com/ashleyzhuang/bootcamp.git) to essentially connect your local repo with the one you created on GitHub.
 1. Run `git push --set-upstream origin master`. You should now see all your local files on the GitHub page! 
 
