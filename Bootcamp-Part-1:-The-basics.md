@@ -1,14 +1,6 @@
-**Deadline: October 19th, 9:00PM ET**
+**Deadline: TBD**
 
-With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully. We'll host office hours this week and next week, so if you're have trouble, just swing by one of our office hours or ask us via email or Slack.
-
-## Video
-
-You can find the video link for this week here: [Video](https://www.youtube.com/watch?v=BaRik_J8iTw)
-
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/1mkl8D5AvCM1e6jiS77IW8m82SEHFwc9hTgtINscDfgM/edit?usp=sharing)
-
-Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
+With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully.
 
 ## Learning React
 
@@ -17,8 +9,6 @@ The first step to this whole bootcamp is **learning React**. Javascript is almos
 The BEST way to introduce React is with Facebook's own tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html).
 
 Yes, it may seem a lot, but it is **worth it** every bit. This will be the majority of the work for this week.
-
-**If you have trouble setting up your local development environment, please come out to my office hours to get help! It's imperative this step works for the remaining of the bootcamp.**
 
 ### TASK #1
 
