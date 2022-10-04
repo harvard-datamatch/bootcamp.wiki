@@ -2,6 +2,8 @@
 
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully.
 
+You can find the (optional) video link for this week here: [Video](https://www.youtube.com/watch?v=BaRik_J8iTw)
+
 ## Learning React
 
 The first step to this whole bootcamp is **learning React**. Javascript is almost solely the only thing you will be using to write code for this project as the framework to build our whole application is React. Yes, you should know at least a little bit of Javascript prior to this (CS50 level is sufficient)!
