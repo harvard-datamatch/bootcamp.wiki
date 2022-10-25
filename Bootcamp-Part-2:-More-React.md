@@ -26,9 +26,9 @@ You can find the video link for this week here:
 * [Part 2](https://www.youtube.com/watch?v=vxBOxks1Wps)
 * [Part 3](https://www.youtube.com/watch?v=yOXSa1sDwaY)
 
-You can find the slides here: [Slides](https://docs.google.com/presentation/d/1TL4woj-orPv5Q0l3KFCxh2kwIUno9VxNvs42TIPjF4A/edit?usp=sharing)
+You can find the slides here: [React Intro](https://docs.google.com/presentation/d/1Jn1qTpDr1gLtp7OqNml7LYTdNTX8oRl03YPZpSq0wVs/edit?usp=sharing), [Git Intro](https://docs.google.com/presentation/d/1-JI6lBHCCGDPHy0xHXh7GM4F5dmzPfJymoLvh1O4Ibc/edit?usp=sharing)
 
-Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because I explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
+Below is a "transcript" of the major steps of the coding, so you can easily come to this document to reference commands that you might have missed. It is not a replacement for the video itself because we explain more in detail conceptual aspects of what each command does. The "transcript" is to supplement the video and not the other way around!
 
 ## Review of React concepts
 
@@ -110,9 +110,9 @@ Feel free to add your on pizzazz and styling, but keep the core functionality th
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/YwsXsFmQT1rpmUdi6) when you're done! It'll notify us to review your work and let me know you finished. Make sure you've pushed all your changes to GitHub!
+Fill out this [form](https://forms.gle/5YFjbN6n82fa1aA28) when you're done! It'll notify us to review your work and let me know you finished. Make sure you've pushed all your changes to GitHub!
 
-Form link: https://forms.gle/YwsXsFmQT1rpmUdi6
+Form link: https://forms.gle/5YFjbN6n82fa1aA28
 
 ## Credits/Resources
 CardViewer component is inspired by and adapted from CS50 Beyond's React curriculum: https://cs50.harvard.edu/beyond/2019/#react
