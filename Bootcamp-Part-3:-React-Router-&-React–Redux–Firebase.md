@@ -1,4 +1,4 @@
-**Deadline: November 15th, 9:00PM ET**
+**Deadline: November 15th, 8:00PM ET**
 
 This week, we will be working on expanding our basic React application to allow for multiple pages and connecting Firebase and React together. This week is a lighter coding workload than usual as it's a lot more of introducing new concepts than actually coding. As usual, if you're stumped, try to come out to one of our office hours to ask questions! Let's get into this week's material.
 
