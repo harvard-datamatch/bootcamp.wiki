@@ -1,4 +1,4 @@
-## Home
+## [Home](https://github.com/harvard-datamatch/bootcamp/wiki)
 
 ## Part 1
 
