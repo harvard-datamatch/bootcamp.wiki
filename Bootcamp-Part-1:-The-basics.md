@@ -1,4 +1,4 @@
-**Deadline: October 18, 2022 EOD**
+**Deadline: October 17, 2022 EOD**
 
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully.
 
