@@ -1,4 +1,4 @@
-**Deadline: November 8th, EOD (End of Day)**
+**Deadline: October 31, EOD (End of Day)**
 
 For the remaining weeks of the bootcamp, we will work towards building a flashcards application, like [Quizlet](https://quizlet.com/). The React tutorial may have been a lot in one go for many of you, so this week we're going to try to solidify your foundations of React. 
 
