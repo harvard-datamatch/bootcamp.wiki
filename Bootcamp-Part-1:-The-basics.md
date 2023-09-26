@@ -1,4 +1,4 @@
-**Deadline: October 17, 2023 8pm EST**
+**Deadline: October 17 8:00pm ET**
 
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully.
 
