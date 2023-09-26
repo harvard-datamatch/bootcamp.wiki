@@ -1,5 +1,7 @@
 # Make it Pretty
 
+Deadline: November 28th 8:00pm ET
+
 Now, make your app pretty using some basic CSS!
 
 To Get started, check out this page for basic CSS knowledge: https://www.w3schools.com/css/css_examples.asp. 
