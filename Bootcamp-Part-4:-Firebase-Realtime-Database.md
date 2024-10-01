@@ -1,4 +1,4 @@
-**Deadline: November 21st 8:00pm ET**
+**Deadline: November 26th 11:59pm ET**
 
 This week, we will be retrieving and saving our flashcards data into Firebase Realtime Database. This allows us to have many different decks of flashcards and allow you to access saved flashcards that other people have created. This is a super exciting week to bring lots of what we've learned together, and it's a good amount of material, so try to start early! As usual, if you're stumped, try to come out to one of my office hours to ask questions.
 
