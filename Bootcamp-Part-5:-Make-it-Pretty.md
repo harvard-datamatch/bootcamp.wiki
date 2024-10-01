@@ -1,6 +1,6 @@
 # Make it Pretty
 
-**Deadline: November 28th 8:00pm ET**
+**Deadline: December 3rd 11:59pm ET**
 
 Now, make your app pretty using some basic CSS!
 
