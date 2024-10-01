@@ -1,4 +1,4 @@
-**Deadline: October 17 8:00pm ET**
+**Deadline: October 15 11:59pm ET**
 
 With every coding project, there requires a bit of setup needed to make sure your development environment is up to date and you have the needed requirements to develop and run code successfully.
 
@@ -76,7 +76,7 @@ Create a new Firebase project `tic-tac-toe` and host your Tic Tac Toe React app 
 
 ## Once you're done
 
-Fill out this [form](https://forms.gle/5iwTENKEyvhNb7rJ7) when you're done!
+Fill out this [form](https://forms.gle/76MLrD6otU6wyr1J8) when you're done!
 
 ## Credits/Resources
 Task #3 is adapted from https://medium.com/swlh/how-to-deploy-a-react-app-with-firebase-hosting-98063c5bf425
