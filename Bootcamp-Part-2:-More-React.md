@@ -1,4 +1,4 @@
-**Deadline: October 31 8:00pm ET**
+**Deadline: October 29th 11:59pm ET**
 
 For the remaining weeks of the bootcamp, we will work towards building a flashcards application, like [Quizlet](https://quizlet.com/). The React tutorial may have been a lot in one go for many of you, so this week we're going to try to solidify your foundations of React. 
 
